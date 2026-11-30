@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-11-30T02:52:01.272Z",
+  "date": "2026-11-30",
+  "stats": {
+    "raw": 155,
+    "inWindow": 99,
+    "relevant": 25,
+    "deduped": 25,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4497,
+    "completion_tokens": 779,
+    "total_tokens": 5276,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4497
+  },
+  "items": [
+    {
+      "category": "行业",
+      "title": "亚马逊拟向其他企业出售自研AI芯片",
+      "summary": "亚马逊CEO贾西在财报电话会上明确，公司将大举进军自研AI芯片销售市场，向其他企业出售自家芯片，打造规模达数十亿美元的业务。贝索斯认为这项业务可能成为亚马逊第四大支柱。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/034/264.htm",
+      "publishedAt": "2026-11-29T23:41:57.000Z",
+      "originalTitle": "挑战英伟达，亚马逊拟向其他企业出售自研 AI 芯片",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "教育部将学生AI素养纳入教育质量评估",
+      "summary": "教育部办公厅印发《中小学生人工智能素养框架（2026年版）》，构建价值观、知识、技能、思维四个维度共12项指标的素养体系。该框架将学生AI素养纳入教育质量评估体系和学生综合素质评价体系。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/034/309.htm",
+      "publishedAt": "2026-11-30T02:06:19.000Z",
+      "originalTitle": "教育部：将学生 AI 素养纳入教育质量评估体系和学生综合素质评价体系",
+      "score": 6,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "杨立昆称仅靠文本训练无法达到人类智能",
+      "summary": "杨立昆反驳业界对扩大文本型大语言模型规模的依赖，认为只用书面数据训练系统永远不可能产生达到人类水平的智能。他用token数量与幼儿视觉输入量作对比，说明文本数据相比人类感官经验十分有限。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/034/261.htm",
+      "publishedAt": "2026-11-29T23:33:03.000Z",
+      "originalTitle": "杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能",
+      "score": 6,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "AI热潮推高光网络设备价格与交付周期",
+      "summary": "网络运营商RETN警告，AI基础设施建设热潮正推高光网络设备价格，自2026年初以来上涨约50%，交货周期最长已达18个月。运营商正与AI数据中心争夺芯片及其他硬件零部件。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/034/305.htm",
+      "publishedAt": "2026-11-30T01:56:41.000Z",
+      "originalTitle": "AI 热潮推高光网络设备价格，有运营商等交付最久得等一年半",
+      "score": 6,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "何小鹏详谈人形机器人量产计划",
+      "summary": "小鹏汽车在智能驾驶领域深耕12年，已实现端到端大模型量产落地，何小鹏正将技术积累迁移至人形机器人并启动硬件量产。他称人形机器人并非造车延伸，而是面向开放空间的全新物理AI挑战。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-11-29T21:52:37.000Z",
+      "originalTitle": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "score": 11,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "奕境汽车将与宇树科技战略合作",
+      "summary": "知情人士称奕境汽车将与宇树科技展开战略合作，覆盖研产供销服全生态链条，分阶段落地终端场景融合、产品研发共创、智慧工厂改造三个板块。宇树机器人将进驻门店承担迎宾、导购、互动陪伴等职能。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/034/268.htm",
+      "publishedAt": "2026-11-29T23:53:43.000Z",
+      "originalTitle": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车",
+      "score": 6,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "Manifold AI登顶RoboDojo主榜",
+      "summary": "Manifold AI的WorldScape Policy 2.5-Preview在RoboDojo-Sim主榜评测中以36.05分宏观成功率位列第一，超越英伟达、OpenAI、Physical Intelligence等公司。该模型同时在双手灵巧操作基准Bench2Dex拿下纯视觉模型赛道第一。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "publishedAt": "2026-11-29T14:27:14.000Z",
+      "originalTitle": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Datadog为AI智能体可观测性新增在线实验",
+      "summary": "Datadog在Agent Observability平台新增Online Experiments能力，支持基于真实生产流量对比AI智能体不同版本行为。该能力将评估得分与延迟、token消耗、执行成本和错误数等运营指标联动分析。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-11-29T10:00:00.000Z",
+      "originalTitle": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "score": 6.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "Claude拒绝协助GTA 6非官方PC移植",
+      "summary": "Anthropic推出限制措施，禁止Claude重新制作现有电子游戏，也不允许协助可能侵犯知识产权的游戏克隆和逆向工程。参与非官方《GTA 6》PC移植的开发者表示Claude已拒绝协助逆向工程。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/034/265.htm",
+      "publishedAt": "2026-11-29T23:45:00.000Z",
+      "originalTitle": "Claude 拒绝协助，开发者转用本地 AI 继续《GTA 6》PC 移植工作",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "o1之父劝优秀学生抓紧辍学搞AI",
+      "summary": "OpenAI科学家Noam Brown在扑克机器人编程大赛上劝学生退学，称等毕业再来搞AI就晚了。该比赛由OpenAI、红杉资本和Citadel Securities联合举办，冠军奖金10万美元。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "publishedAt": "2026-11-29T14:27:27.000Z",
+      "originalTitle": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "score": 6,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
