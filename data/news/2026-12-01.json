@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-01T10:06:08.788Z",
+  "date": "2026-12-01",
+  "stats": {
+    "raw": 155,
+    "inWindow": 117,
+    "relevant": 42,
+    "deduped": 42,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3591,
+    "completion_tokens": 781,
+    "total_tokens": 4372,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3591
+  },
+  "items": [
+    {
+      "category": "融资收购",
+      "title": "OpenAI融资遇阻，下调至1.25万亿美元估值筹200亿",
+      "summary": "OpenAI新一轮融资面临严重阻力，计划以1.25万亿美元估值筹集200亿美元，并延长了投资者参与窗口期。报道称其季度运营亏损约135亿美元，远高于Anthropic的5.67亿美元。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/035/056.htm",
+      "publishedAt": "2026-12-01T07:39:09.000Z",
+      "originalTitle": "消息称 OpenAI 新一轮融资遇阻，已调整为以 1.25 万亿美元估值筹集 200 亿美元",
+      "score": 9.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "Anthropic公开内部Claude模型密码学突破",
+      "summary": "Anthropic公开一项针对后量子密码的研究成果，一个尚未公开的内部研究版Claude模型在格密码领域取得四项理论突破，385个定理全部通过Lean验证。相关草案此前已秘密提交国际密码学家团队评估。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "publishedAt": "2026-12-01T04:01:15.000Z",
+      "originalTitle": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "score": 7,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "微软AI CEO苏莱曼批评Anthropic的Claude福祉保护",
+      "summary": "微软AI部门CEO苏莱曼公开批评Anthropic对Claude模型采取的福祉保护措施，称其走错方向且非常危险，并表示微软不会采取类似做法。Anthropic今年10月已将持续无必要辱骂模型列为可能违规情形。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/035/059.htm",
+      "publishedAt": "2026-12-01T07:41:33.000Z",
+      "originalTitle": "微软 AI CEO 苏莱曼痛批 Anthropic 给 Claude 提供福祉保护：走错路了，很危险",
+      "score": 10,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "黄仁勋称英伟达将收紧AI出口管制",
+      "summary": "The Verge报道，英伟达CEO黄仁勋表示英伟达将在AI出口管制方面采取强硬立场。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "publishedAt": "2026-11-30T15:03:11.000Z",
+      "originalTitle": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "score": 6.9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "OpenAI呼应Anthropic放缓AI呼吁但缺少细节",
+      "summary": "在Anthropic CEO Amodei发布关于为AI前沿发展设定节奏的立法建议长文数小时后，OpenAI CEO Altman与总裁Brockman发表了一篇类似精神的博客文章，但细节远少于前者，且未提及政府。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "publishedAt": "2026-11-30T21:17:40.000Z",
+      "originalTitle": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "score": 9.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "融资收购",
+      "title": "AI并购整合初创Aries Global获5亿美元融资",
+      "summary": "英国初创公司Aries Global从General Catalyst的Customer Value Fund获得5亿美元非稀释性增长融资。该公司收购成熟软件企业，并利用AI改进其产品与盈利能力。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "originalTitle": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "融资收购",
+      "title": "印度政府领投Soket AI 2700万美元种子轮",
+      "summary": "印度政府领投总部位于班加罗尔的Soket AI 2700万美元种子轮融资，该20人初创公司致力于打造印度本土AI模型，以减少对美国和中国模型的依赖。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "publishedAt": "2026-12-01T08:30:00.000Z",
+      "originalTitle": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "佰维存储目标2027年AI端侧存储营收超百亿",
+      "summary": "佰维存储发布投资者关系活动记录表公告，称力争2027年度AI新兴端侧存储业务营业收入不低于100亿元。公司表示存货策略基于未来销售预期和存储资源供应情况动态调整。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/035/171.htm",
+      "publishedAt": "2026-12-01T09:18:44.000Z",
+      "originalTitle": "佰维存储：力争 2027 年度 AI 新兴端侧存储业务营业收入不低于 100 亿元",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "B站推出AI开源先锋计划扶持开发者",
+      "summary": "B站宣布推出AI开源先锋计划，面向AI开发者与研究员提供亿级流量与生态资源专项扶持，十余位GitHub万星开发者已率先加入。过去一年B站AI开发者数量同比增长87%。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "publishedAt": "2026-12-01T05:02:59.000Z",
+      "originalTitle": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "score": 7,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "亿脑万象工业物理大模型在联合国首发",
+      "summary": "物理AI大模型企业亿脑万象在联合国会议上发布工业物理大模型亿脑万象IIINNOW，由应放天教授面向全球174个成员国正式发布。这是工程物理大模型首次在全球多边工业舞台亮相。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "publishedAt": "2026-12-01T03:45:57.000Z",
+      "originalTitle": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "score": 8,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
