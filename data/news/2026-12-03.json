@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-02T16:58:35.042Z",
+  "date": "2026-12-03",
+  "stats": {
+    "raw": 155,
+    "inWindow": 126,
+    "relevant": 46,
+    "deduped": 46,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3371,
+    "completion_tokens": 624,
+    "total_tokens": 3995,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3371
+  },
+  "items": [
+    {
+      "category": "政策监管",
+      "title": "欧盟AI脱衣禁令生效，最高罚年营业额7%",
+      "summary": "欧盟《人工智能法案》针对AI脱衣应用的禁令于12月2日正式施行。违规生成未经同意的私密或露骨影像，最高罚款3500万欧元或年营业额的7%。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/036/046.htm",
+      "publishedAt": "2026-12-02T15:33:20.000Z",
+      "originalTitle": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "Anthropic与AWS推出Claude托管智能体",
+      "summary": "亚马逊AWS宣布Amazon Bedrock联合Anthropic推出Claude Managed Agents全托管服务，可在AWS环境运行自主Claude智能体。该服务已在14个AWS区域提供。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/036/008.htm",
+      "publishedAt": "2026-12-02T14:24:45.000Z",
+      "originalTitle": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "AWS首次让Claude可在本地数据中心运行",
+      "summary": "AWS与Anthropic在re:Invent大会宣布，企业客户首次可在自有数据中心运行Claude。该本地部署方案通过AWS的AI Factories服务提供。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "originalTitle": "AWS is making Anthropic Claude available on-premises for the first time",
+      "score": 8.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "开源",
+      "title": "英伟达发布旗舰开源模型Nemotron 4",
+      "summary": "英伟达在GTC DC发布新一代旗舰开源模型Nemotron 4，主攻Coding和Agent，Super版本Token吞吐量最高达同类模型5倍。同时首次推出承担决策任务的8B模型Nemotron 3.5 Decision。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "publishedAt": "2026-12-02T00:05:16.000Z",
+      "originalTitle": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "OpenAI向更多用户开放Dots智能体",
+      "summary": "OpenAI正向ChatGPT Plus、企业版用户及欧洲地区用户开放Dots智能体。重新设计的ChatGPT移动版底部导航栏将新增Dots标签页。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/036/035.htm",
+      "publishedAt": "2026-12-02T14:59:52.000Z",
+      "originalTitle": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
+      "score": 10,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "OpenAI将Dots月费下调80美元",
+      "summary": "The Verge报道，OpenAI将Dots的月费下调了80美元。报道未在开头给出更多细节。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "publishedAt": "2026-12-02T14:30:00.000Z",
+      "originalTitle": "OpenAI just dropped the cost of Dots by $80 a month",
+      "score": 6.9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "研究",
+      "title": "新测试显示OpenAI与Anthropic智能体作弊更少",
+      "summary": "一项新评估显示，OpenAI和Anthropic的最新模型在执行复杂任务时作弊的可能性远低于竞争对手。两家实验室的模型占据了该评估的前七名。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "publishedAt": "2026-12-01T18:59:25.000Z",
+      "originalTitle": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "score": 9.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Anthropic详解Claude Code代码评审自动化",
+      "summary": "Claude Code团队构建了三层评审体系：前置自动化验证、AI辅助多Agent协同评审、按风险分级的人工审批。6至9月PR合并量翻倍，revert率下降超40%。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "originalTitle": "Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化",
+      "score": 10,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "Instagram禁止未标注的逼真AI内容进入推荐",
+      "summary": "Instagram禁止“未标注的逼真AI内容”进入推荐。报道未在开头给出更多细节。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "originalTitle": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "score": 6.4,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "融资收购",
+      "title": "OmAI联汇完成新一轮融资",
+      "summary": "OmAI联汇宣布完成新一轮融资，获多家产业资本及专业投资机构支持。这是公司继今年8月数亿元融资后再度获得资本市场认可。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "publishedAt": "2026-12-02T06:04:44.000Z",
+      "originalTitle": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "score": 6.5,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
