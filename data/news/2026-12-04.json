@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-03T21:06:07.212Z",
+  "date": "2026-12-04",
+  "stats": {
+    "raw": 155,
+    "inWindow": 121,
+    "relevant": 38,
+    "deduped": 38,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3594,
+    "completion_tokens": 709,
+    "total_tokens": 4303,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3594
+  },
+  "items": [
+    {
+      "category": "产品发布",
+      "title": "Meta推出Muse Charm AI随身设备，售价299美元",
+      "summary": "Meta正式推出Muse Charm，售价299美元，仅在美国发售。该设备支持语音与AI智能体互动，可整理会议笔记、提醒日程，具备5G网络与指纹识别，续航最长24小时。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/036/635.htm",
+      "publishedAt": "2026-12-03T14:49:30.000Z",
+      "originalTitle": "299 美元：Meta 正式推出 Muse Charm AI 随身设备",
+      "score": 8,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "DeepSeek发布AI风险管控文件，设三级标准",
+      "summary": "DeepSeek发布《AI系统性风险管理政策摘要》，建立模型全生命周期风险评估与管理框架。文件制定三级风险管理标准及对应发布策略，L1级模型可上线并公开权重。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/036/622.htm",
+      "publishedAt": "2026-12-03T13:47:50.000Z",
+      "originalTitle": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+      "score": 8,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "开源",
+      "title": "谷歌向CNCF捐赠Agent Substrate与gVisor",
+      "summary": "谷歌宣布将Agent Substrate和gVisor捐赠给云原生计算基金会，本次捐赠还包含开源强化学习编排项目OpenRL。此举意在解决安全执行不受信任代码与管理智能体生命周期开销两大难题。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "originalTitle": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+      "score": 9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Anthropic将在印度设立前沿AI应用实验室",
+      "summary": "Anthropic表示计划于2027年初在印度设立前沿AI应用实验室，初期组建小规模工程师团队。该实验室将直接与印度政府部门、国家级机构和非营利组织合作，把现有模型应用于公共部门。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/036/602.htm",
+      "publishedAt": "2026-12-03T12:50:54.000Z",
+      "originalTitle": "Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "Omdia：2031年人形机器人出货量将超112万台",
+      "summary": "Omdia预计2025年全球人形机器人出货量约1.5万台，2031年将超过112万台，复合年增长率达105%。报告指出具备触觉反馈的灵巧操作手仍是制约大规模落地的关键瓶颈。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/036/596.htm",
+      "publishedAt": "2026-12-03T12:24:19.000Z",
+      "originalTitle": "Omdia：2031 年人形机器人出货量将超 112 万台，灵巧手与触觉感知是商用核心瓶颈",
+      "score": 9.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "Anthropic推迟Neon训练，OpenAI同步提出安全方案",
+      "summary": "Anthropic CEO Dario Amodei宣布将最新AI模型训练计划至少推迟6周以确保符合安全标准。数小时后，OpenAI CEO Sam Altman等人联合署名提出两项适用于整个行业的AI发展限制方案。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-03T15:33:59.000Z",
+      "originalTitle": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+      "score": 10,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "黄仁勋解释英伟达2025年6月对Megaspeed断供",
+      "summary": "英伟达CEO黄仁勋向议员表示，公司于2025年6月停止向马来西亚数据中心运营商Megaspeed供应AI芯片。原因是该公司抵制英伟达在芯片走私中国担忧下检查其设备的努力。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "publishedAt": "2026-12-03T16:40:08.000Z",
+      "originalTitle": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "OpenAI因气候污染面临人权投诉",
+      "summary": "The Verge报道，OpenAI因气候污染问题被提起人权投诉。该报道归入AI政策与科学类别，正文未提供更多细节。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "publishedAt": "2026-12-03T20:22:46.000Z",
+      "originalTitle": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "score": 6.4,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "研究",
+      "title": "Mistral发布物理基础模型Crashtral",
+      "summary": "Mistral推出物理基础模型Mistral Crash Dynamics，代号Crashtral，属于其Forged模型系列。该模型可在数秒内预测车辆结构在正面碰撞中的变形，并跨车型泛化碰撞物理规律，目前以早期预览形式提供。",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "publishedAt": "2026-12-03T14:02:25.000Z",
+      "originalTitle": "Mistral Crash Dynamics, aka Crashtral",
+      "score": 5.2,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "MiniMax发布M4模型",
+      "summary": "MiniMax发布M4模型。候选正文仅为代码仓库页面内容，未提供模型能力、参数或上线范围的更多信息。",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "publishedAt": "2026-12-03T15:52:34.000Z",
+      "originalTitle": "Introducing MiniMax M4",
+      "score": 6.7,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
