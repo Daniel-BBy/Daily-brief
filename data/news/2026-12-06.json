@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-06T02:34:42.801Z",
+  "date": "2026-12-06",
+  "stats": {
+    "raw": 155,
+    "inWindow": 99,
+    "relevant": 32,
+    "deduped": 32,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4156,
+    "completion_tokens": 880,
+    "total_tokens": 5036,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4156
+  },
+  "items": [
+    {
+      "category": "政策监管",
+      "title": "Anthropic与OpenAI联合声明发现加密算法漏洞",
+      "summary": "两家公司称研究人员在测试尚未发布的模型时，分别发现一些保护互联网安全的加密算法存在漏洞，这些漏洞存在于底层数学中且一直存在。声明称不影响NIST后量子标准、不构成对公众的直接威胁，并强烈支持加快转向后量子密码学。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/562.htm",
+      "publishedAt": "2026-12-05T22:48:03.000Z",
+      "originalTitle": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "消息称OpenAI年化营收约500亿美元",
+      "summary": "据消息人士向《华尔街日报》透露，截至11月底OpenAI年化营收约500亿美元，与两个月前基本持平，本季度增长未达预期。OpenAI在11月17日推出旗舰模型新版本，营收未随之立刻上涨。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/563.htm",
+      "publishedAt": "2026-12-05T22:50:58.000Z",
+      "originalTitle": "消息称 OpenAI 年化营收约 500 亿美元，增长未达预期",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "马斯克称AI4潜力未尽，AI5先给Optimus使用",
+      "summary": "在特斯拉2026年年度股东大会上，马斯克表示运行在AI4上的FSD软件效率相比去年年初提升约十倍，尚未摸到芯片性能上限。他表示AI5芯片先给Optimus人形机器人使用。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/567.htm",
+      "publishedAt": "2026-12-05T23:00:52.000Z",
+      "originalTitle": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "马斯克急租英伟达GB300算力供Grok推理",
+      "summary": "马斯克回应显卡租金报道时称，小规模算力块租赁价格在下降，但大规模高速互联集群成本正大幅走高。他透露旗下航天企业正紧急寻找可即时租用的算力承载Grok推理，只接受已上线的英伟达GB300。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/580.htm",
+      "publishedAt": "2026-12-06T00:05:37.000Z",
+      "originalTitle": "马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "团队将DeepSeek模型改造为循环Transformer",
+      "summary": "研究团队在DeepSeek V4.1-Flash架构上把编码器18层圈成循环块，用同一组权重连续跑8轮，使每个token全局KV缓存占用降至传统方案的1/36.8。4张GB200实测可装下38个128K请求，峰值吞吐达基线3.6倍。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "publishedAt": "2026-12-05T09:22:59.000Z",
+      "originalTitle": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "score": 8,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "研究",
+      "title": "Anthropic公开Claude预训练loss曲线",
+      "summary": "Anthropic联合创始人Jared Kaplan公开了从2022年早期模型到最新旗舰乃至未发布内部模型的预训练损失曲线。他此次公开数据是为与OpenAI首席科学家Jakub Pachocki展开技术辩论，并讨论给预训练设红线的问题。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "publishedAt": "2026-12-05T09:19:34.000Z",
+      "originalTitle": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Claude Code新增实验性代码模式",
+      "summary": "Anthropic为Claude Code加入实验性代码模式，模型不再逐个发起Bash、Read或Edit工具调用，而是编写JavaScript驱动工具。该功能默认关闭，需v2.1.323或更高版本并通过环境变量启用，官方警告可能随时调整或移除。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "originalTitle": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "score": 4.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "YouTube将完全AI音乐排除在订阅分成外",
+      "summary": "YouTube表示将采取措施保护人类音乐人，但不会把AI生成音乐从平台移除。公司称在向艺人支付订阅收入时，将排除任何“完全由AI”生成的音乐。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "originalTitle": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "score": 5.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Omdia预测2030年智能头显出货6000万部",
+      "summary": "Omdia预测全球智能头显年出货量将从2025年的1540万部增至2030年的6000万部，其中AI眼镜从830万部升至4500万部，贡献主要增量。当前早期需求主要来自免手持第一视角拍照与视频拍摄。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/559.htm",
+      "publishedAt": "2026-12-05T18:00:23.000Z",
+      "originalTitle": "Omdia：全球智能头显出货量 2030 年将达 6000 万部，AI 眼镜将贡献主要增量",
+      "score": 7.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "Anthropic数学家借Claude破解黎曼猜想",
+      "summary": "Anthropic员工莱文特·阿尔珀厄上个月利用Claude破解了数学界知名未解难题。克雷数学研究所所长布里德森表示，在数学家提炼出足够“人类可理解的知识”之前，百万美元奖金不会发放。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/599.htm",
+      "publishedAt": "2026-12-06T01:39:17.000Z",
+      "originalTitle": "Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题",
+      "score": 8,
+      "bodyMethod": "rss"
+    }
+  ]
+}
