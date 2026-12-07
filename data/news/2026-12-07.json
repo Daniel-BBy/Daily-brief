@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-07T02:46:43.485Z",
+  "date": "2026-12-07",
+  "stats": {
+    "raw": 155,
+    "inWindow": 91,
+    "relevant": 22,
+    "deduped": 22,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3982,
+    "completion_tokens": 842,
+    "total_tokens": 4824,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3982
+  },
+  "items": [
+    {
+      "category": "政策监管",
+      "title": "美NSA拟限制AI密码学研究，多家企业暂停",
+      "summary": "路透社报道，美国国家安全局正考虑对AI企业开展的密码学研究推出大范围限制措施，包括要求相关人员持有安全许可、限制搜寻加密算法漏洞，重大发现须先交该机构审阅。谷歌、OpenAI及Anthropic已应要求暂停相关研究。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/798.htm",
+      "publishedAt": "2026-12-06T22:56:58.000Z",
+      "originalTitle": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "OpenAI营收增速放缓，软银信用风险飙升",
+      "summary": "彭博社报道，因OpenAI营收增长放缓，市场担忧软银能否收回AI领域巨额投资，软银五年期债务违约保险成本升至约585个基点，为2009年8月以来最高。软银不断举债为AI投资提供资金。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/865.htm",
+      "publishedAt": "2026-12-07T02:09:03.000Z",
+      "originalTitle": "OpenAI 营收增速放缓，软银信用风险飙升至 2009 年以来最高水平",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "DeepMind发布Gemini Robotics 2.5",
+      "summary": "谷歌DeepMind发布视觉-语言-动作模型Gemini Robotics 2.5，聚焦真实环境下的灵巧操控、可靠性与安全性，任务成功率较之前版本提升30%–100%。模型已在200多项任务上评估，原生支持Apollo 2人形与Franka Duo桌面机器人。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-06T11:00:00.000Z",
+      "originalTitle": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "score": 9.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "中电信发布昇腾超节点训练的千亿MoE模型",
+      "summary": "中国电信发布星辰大模型系列新成员Xing4.1-Preview，总参数规模285B，推理激活参数量17B，原生支持1M上下文窗口。华为计算称该千亿参数MoE大模型基于昇腾超节点训练，面向长上下文交互、复杂推理与智能体工作流。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/804.htm",
+      "publishedAt": "2026-12-06T23:17:48.000Z",
+      "originalTitle": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview",
+      "score": 7,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "全球最高全尺寸双足人形机器人鸿鹄贰号发布",
+      "summary": "成都人形机器人创新中心推出面向工业、工程级的全尺寸人形机器人鸿鹄贰号，高度达2.05米，自重100kg，配置74个关节自由度，搭载自研“最强大脑”，可在非结构化复杂工业场景中全自主作业。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/037/853.htm",
+      "publishedAt": "2026-12-07T02:00:39.000Z",
+      "originalTitle": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "MSRA等开源Agent框架Freehand",
+      "summary": "微软亚洲研究院联合西安交通大学、浙江大学、复旦大学推出开源Agent Harness Freehand，只给模型约200词运行说明、一个可自设超时的bash工具和一份可自行编辑的本地记忆文件。在5大领域基准、3大前沿模型评测中平均得分高出各家官方Harness。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "publishedAt": "2026-12-06T04:13:24.000Z",
+      "originalTitle": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "score": 6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "苹果或为AI智能体打造应用商店",
+      "summary": "据The Verge报道，彭博社消息称苹果可能为AI智能体构建一个App Store。报道未在正文开头给出更多细节。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "originalTitle": "Apple could build an App Store for AI agents",
+      "score": 5.4,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "YouTube取消AI音乐变现资格",
+      "summary": "据The Verge报道，YouTube正在取消AI音乐的变现资格，谷歌还将采取相关措施。正文开头未给出更多细节。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "originalTitle": "YouTube is demonetizing AI music",
+      "score": 5.4,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Vercel推出人机协同任务看板Board",
+      "summary": "Vercel推出实验性无界面消息看板Vercel Board，让人类和编码智能体在不同工具与运行环境之间协调任务，Claude Code、Codex等可在同一看板协作。任务具租约语义，5分钟可续期，冲突时自动失败。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "originalTitle": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "score": 5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Vibe-coding创企Anything关停AI应用构建器",
+      "summary": "旧金山vibe-coding初创公司Anything在以1亿美元估值融资一年多后，关停其AI驱动的应用构建器，并通过邮件通知用户。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "originalTitle": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
