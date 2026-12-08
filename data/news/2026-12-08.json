@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-08T07:13:22.269Z",
+  "date": "2026-12-08",
+  "stats": {
+    "raw": 155,
+    "inWindow": 108,
+    "relevant": 29,
+    "deduped": 29,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4289,
+    "completion_tokens": 850,
+    "total_tokens": 5139,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4289
+  },
+  "items": [
+    {
+      "category": "行业",
+      "title": "英伟达20年来首次推迟提交季报，股价收跌5.72%",
+      "summary": "英伟达因内部财务控制存在重大缺陷，无法按时提交2027财年第三财季10-Q报告，原定截止日为12月4日。美股12月7日收盘其股价下跌5.72%，盘中一度跌超7%，当前市值3.15万亿美元。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/038/543.htm",
+      "publishedAt": "2026-12-08T06:39:05.000Z",
+      "originalTitle": "英伟达股价承压：20 年来首次推迟提交季报，周一美股收盘报跌 5.72%",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "融资收购",
+      "title": "英国向三家AI芯片初创企业授予1.468亿英镑合同",
+      "summary": "英国政府宣布向Fractile、OLIX、Lumai三家本土AI芯片初创企业提供合计1.468亿英镑合同，并将作为早期客户支持其商业化。英国政府表示，这些合同将支持450个就业岗位。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/038/419.htm",
+      "publishedAt": "2026-12-08T03:27:01.000Z",
+      "originalTitle": "英国向三家本土人工智能芯片初创企业授予 1.468 亿英镑合同",
+      "score": 9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "研究",
+      "title": "讯飞医疗影像大模型登顶哈佛ReXrank榜单",
+      "summary": "哈佛医学院发起的国际医学影像AI评测榜单ReXrank更新，讯飞医疗XONE在胸部X光影像所见生成任务四大数据集上均位列第一。该榜单使用从美国67个医疗站点收集的1万例未公开病例，并引入CRIMSON评价指标。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "publishedAt": "2026-12-08T01:01:02.000Z",
+      "originalTitle": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "英伟达聘请猎头寻找公司首位首席合规官",
+      "summary": "据彭博社报道，英伟达聘请罗盛咨询寻找公司首任首席合规官，驻旧金山董事总经理杰基·罗斯将协助负责此次招聘。新任首席合规官将直接向CEO和董事会汇报。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/038/404.htm",
+      "publishedAt": "2026-12-08T03:05:18.000Z",
+      "originalTitle": "为寻找公司史上首位首席合规官，曝英伟达专门聘请猎头公司",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "开源",
+      "title": "蚂蚁数科开源零知识证明虚拟机zkDTVM",
+      "summary": "蚂蚁链宣布开源自主研发的零知识证明虚拟机zkDTVM，采用纯哈希密码学路线应对后量子安全挑战。其执行模型、算术电路与证明系统均深度适配GPU并行架构，并非简单内核替换。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/SEhzbqQTrFFr9wiW5OIu?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-07T18:50:17.000Z",
+      "originalTitle": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+      "score": 5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "OmAI发布面向物理AI的VLX-Decide决策模型",
+      "summary": "OmAI联汇发布端侧原生多模态模型VLX-Decide，补齐VLX模型矩阵的决策环节，完成从感知、定位到决策、行动的闭环。该模型采用直接打分机制，面向机器人、无人机等物理世界实时决策场景。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "publishedAt": "2026-12-08T02:50:12.000Z",
+      "originalTitle": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "英伟达、微软与OpenAI合作连接AI智能体",
+      "summary": "The Verge报道，英伟达、微软与OpenAI联手推进AI智能体连接。报道未在正文开头披露更多合作细节。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "publishedAt": "2026-12-07T18:26:12.000Z",
+      "originalTitle": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "score": 8.9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Instinct与DoorDash合作推进智能体代下单配送",
+      "summary": "Instinct CEO Noah Shinn宣布与DoorDash达成合作，用户可通过Instinct智能体在餐厅、杂货店和零售店下单。该合作旨在为配送增加一层自动化能力。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "originalTitle": "Instinct and DoorDash team up for agent-led deliveries",
+      "score": 5.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "单兵便携式自动跟瞄激光枪亮相中国航展",
+      "summary": "第十六届中国国际航空航天博览会在珠海开幕，莲洲展区展示单兵便携式自动跟瞄激光枪，整机13.8公斤，内置AI智能光学校正系统，可自主识别、跟踪、锁定空中目标。其激光功率1.5千瓦，损伤无人机距离最高可达600米。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/038/400.htm",
+      "publishedAt": "2026-12-08T02:47:58.000Z",
+      "originalTitle": "单兵便携式自动跟瞄激光枪亮相 2026 中国航展：背起来就能走，内置 AI 识别跟踪系统",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "马克·库班吐槽AI智能体带来智能体焦虑",
+      "summary": "亿万富翁投资人马克·库班在X平台发文称，让AI智能体接管待办事项后，智能体会找出大量无价值内容，又因无法访问数据而找不到所需信息，导致未读列表压力巨大。他认为需要让模型学会过滤智能体垃圾信息。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/038/456.htm",
+      "publishedAt": "2026-12-08T03:38:33.000Z",
+      "originalTitle": "亿万富翁投资人马克 · 库班吐槽 AI 智能体：能帮忙处理工作，也带来不少麻烦",
+      "score": 8,
+      "bodyMethod": "rss"
+    }
+  ]
+}
