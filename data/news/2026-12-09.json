@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-09T05:59:57.635Z",
+  "date": "2026-12-09",
+  "stats": {
+    "raw": 155,
+    "inWindow": 119,
+    "relevant": 43,
+    "deduped": 43,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3869,
+    "completion_tokens": 882,
+    "total_tokens": 4751,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3869
+  },
+  "items": [
+    {
+      "category": "具身智能",
+      "title": "Anthropic被曝内部自研机器人，年薪40万美元招安全研究员",
+      "summary": "据Business Insider报道，一份被撤下的招聘启事显示Anthropic正在内部研发机器人，愿以超过40万美元年薪聘请安全研究员与机器人团队合作。招聘启事称其模型正走出数据中心，运行在机器人、嵌入式加速器及传感器、摄像头、控制器等边缘设备上。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/038/999.htm",
+      "publishedAt": "2026-12-09T01:42:17.000Z",
+      "originalTitle": "Anthropic 正自研机器人，年薪 40 万美元招聘安全研究员",
+      "score": 11,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "Anthropic员工称用Claude在数论领域取得8项新成果",
+      "summary": "Anthropic员工莱文特·阿尔珀厄在X平台发文称，与一位未公开姓名的同事重度调用Claude，在数论领域取得8项新成果，包括abc猜想（含Szpiro）和有效版Roth等。帖子称成果尚未经同行验证，发稿前查看量超过821.3万次。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/039/071.htm",
+      "publishedAt": "2026-12-09T03:12:15.000Z",
+      "originalTitle": "查看量破 820 万：专家官宣靠 Claude AI 连续攻克 ABC 猜想等重磅数学难题",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "Anthropic禁止用Claude研究常用加密标准漏洞",
+      "summary": "Anthropic宣布禁止用户使用Claude研究广泛使用的加密标准中的漏洞。公司称新的防护措施已在Mythos 5.2中生效。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "publishedAt": "2026-12-08T19:45:07.000Z",
+      "originalTitle": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "score": 7.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "消息称余承东不再直接负责华为AI大模型业务",
+      "summary": "据“创智记”公众号消息，从多位内部人士处了解，今年10月左右，余承东已不再直接负责华为AI大模型业务，盘古大模型重回2012实验室。此前余承东曾在HDC 2026发布开源盘古openPangu 2.0。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/039/076.htm",
+      "publishedAt": "2026-12-09T03:19:53.000Z",
+      "originalTitle": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Manus 2.0在AI PPT盲测榜单位列综合第一",
+      "summary": "DesignArena团队Intelligence发布最新AI PPT幻灯片排行榜，Manus 2.0以1315的Elo评分位列综合第一，领先Claude Code中的Claude Opus 5.5（1311）、Playyy（1285）和Gamma 5（1248）。在超过2400次盲测比较中，Manus 2.0获得第一。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/039/119.htm",
+      "publishedAt": "2026-12-09T05:08:48.000Z",
+      "originalTitle": "最强 AI PPT 盲测产品：Manus 2.0 力压 Claude Opus 5.5，拿下四项全球第一",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "Canva推出可跨整个平台设计的AI智能体",
+      "summary": "Canva发布新的AI智能体，可在其整个平台上进行设计。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "originalTitle": "Canva’s new AI agent can design across its entire platform",
+      "score": 7.4,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "融资收购",
+      "title": "Concept融资1800万美元，教AI智能体成为好同事",
+      "summary": "Concept完成1800万美元融资，用于教AI智能体如何成为好同事。报道称企业AI面临模型能解百年数学难题却难以成为有用同事的问题，这促使新一代初创公司重新审视模型训练的基本要素。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "publishedAt": "2026-12-08T20:32:13.000Z",
+      "originalTitle": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "score": 6.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "美国司法部将Megaspeed与英伟达芯片走私指控关联",
+      "summary": "美国司法部将Megaspeed与涉嫌英伟达芯片走私的指控关联起来。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "publishedAt": "2026-12-08T19:40:46.000Z",
+      "originalTitle": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "score": 5.4,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "火山引擎为PICO推出VR AI画质增强方案",
+      "summary": "PICO Space Pro与Seedance Space联合实现AI生成的180°双目立体空间视频。火山引擎为此推出面向VR的AI画质增强方案，覆盖8K超分、人脸精修、细节生成与多平面处理。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T18:45:27.000Z",
+      "originalTitle": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+      "score": 5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "讯飞语音大模型实测：支持202种方言、99种语言",
+      "summary": "文章实测讯飞Spark-Audio-1.0与语音听写大模型V2.0两款语音模型在复杂场景下的工程落地能力。Spark-Audio-1.0支持说话人分离、多语种/方言识别、环境音识别及音频问答，语音听写大模型V2.0聚焦高噪、中英混杂、多人对话等鲁棒性挑战。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-08T16:44:41.000Z",
+      "originalTitle": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "score": 5,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
