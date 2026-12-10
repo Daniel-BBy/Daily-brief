@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-10T09:53:06.464Z",
+  "date": "2026-12-10",
+  "stats": {
+    "raw": 155,
+    "inWindow": 119,
+    "relevant": 39,
+    "deduped": 39,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4479,
+    "completion_tokens": 879,
+    "total_tokens": 5358,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4479
+  },
+  "items": [
+    {
+      "category": "行业",
+      "title": "英伟达微软OpenAI组建Agent上下文互操作联盟",
+      "summary": "英伟达、微软、OpenAI与Notion联合发布《可互操作上下文》公开信，组建行业联盟并设立工作组，推动不同AI智能体间数据、记忆与上下文的跨平台迁移共享。联盟将推动MCP、AGENTS.md等四大现有规范的协同扩展与补全。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-09T22:53:58.000Z",
+      "originalTitle": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席",
+      "score": 9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "谷歌AI Ultra开放第三方智能体接入Gemini 4",
+      "summary": "谷歌宣布为Google AI Ultra订阅用户开放官方渠道，允许在OpenClaw等指定第三方智能体框架中直接调用Gemini 4系列模型。试点持续至2027年1月9日，仅限个人账户订阅者及付费家庭计划管理者。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/039/883.htm",
+      "publishedAt": "2026-12-10T07:17:33.000Z",
+      "originalTitle": "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点：不占用 Antigravity 额度，支持 Gemini 4 四款模型",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "英伟达开源推理模型获NeurIPS最佳论文",
+      "summary": "NeurIPS 2026揭晓主赛道四篇最佳论文，英伟达凭开源推理模型工作《Nemotron-Cascade》从30709篇投稿中获奖。该方法采用分阶段逐领域串行训练，14B模型在LiveCodeBench上反超671B的DeepSeek-R1-0528。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "publishedAt": "2026-12-09T09:56:30.000Z",
+      "originalTitle": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "港大团队让机器人自主改代码提升成功率",
+      "summary": "香港大学罗平团队提出PhysicalRSI框架，让机器人通过分析失败录像与轨迹自主修改控制逻辑，不更新底层模型参数实现递归式自我改进。五轮迭代使叠衣成功率从27.5%升至60%，在RoboDojo-Sim上相对GPT-6 Astra提升近40%。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "originalTitle": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "融资收购",
+      "title": "AI药物发现公司Valkai估值达15亿美元",
+      "summary": "AI药物发现初创公司Valkai宣布完成B轮融资，估值达15亿美元，公司由29岁的Vignesh Rajendran运营。公司未披露本轮金额，但表示累计融资已超过2.5亿美元。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "publishedAt": "2026-12-09T22:19:32.000Z",
+      "originalTitle": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "score": 6.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Anything关停AI应用构建托管业务",
+      "summary": "Anything宣布停止AI应用构建和托管业务，给出三阶段下线时间表：12月11日关闭编辑器，2027年1月4日关闭托管服务，用户需在2027年3月4日前完成迁移或导出。公司转向未披露的新方向，不再延续Vibe Coding路径。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-09T15:37:16.000Z",
+      "originalTitle": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "score": 7,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "OpenAI称ChatGPT新增涉暴力对话干预措施",
+      "summary": "OpenAI表示ChatGPT针对涉及对他人存在暴力风险的对话新增了干预措施。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "publishedAt": "2026-12-09T23:19:04.000Z",
+      "originalTitle": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "score": 7.4,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Meta AI智能体Muse登陆香港市场",
+      "summary": "Meta宣布其AI智能体应用Muse登陆香港特别行政区市场，首批合作伙伴包括OpenRice、THE GULU、Keeta、HKMovie、Klook、KKday、Agoda及Trip.com，协助用户整合餐厅清单、订座、更新行程、搜寻电影、订购外卖及规划旅游等日常事务。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/039/921.htm",
+      "publishedAt": "2026-12-10T08:34:09.000Z",
+      "originalTitle": "Meta 旗下 AI 智能体 Muse 登陆香港市场，首批合作伙伴包括 Keeta、Klook 等",
+      "score": 8,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "秘塔MiniMax H3视频生成降价至1分钱每秒",
+      "summary": "秘塔自主部署的MiniMax H3视频生成服务降价，大客户生成768p视频每秒低至0.01元，480p低至0.007元/秒。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "publishedAt": "2026-12-09T15:22:15.000Z",
+      "originalTitle": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "score": 6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "英伟达CFO代班临时CEO 11天获2025万美元奖励",
+      "summary": "英伟达提交SEC文件显示，为表彰CFO科莱特·克雷斯担任临时CEO 11天的额外职责，公司将发放价值2025万美元奖励，含25万美元现金津贴及目标价值2000万美元的股票奖励，股票两年内按季度归属。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/040/005.htm",
+      "publishedAt": "2026-12-10T09:13:19.000Z",
+      "originalTitle": "每小时入账 7.7 万美元，英伟达 CFO 克雷斯代班黄仁勋 11 天获价值 2025 万美元奖励",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    }
+  ]
+}
