@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-11T11:02:27.721Z",
+  "date": "2026-12-11",
+  "stats": {
+    "raw": 155,
+    "inWindow": 111,
+    "relevant": 33,
+    "deduped": 33,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3702,
+    "completion_tokens": 729,
+    "total_tokens": 4431,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3702
+  },
+  "items": [
+    {
+      "category": "产品发布",
+      "title": "谷歌Gemini Agent面向全球企业全面开放",
+      "summary": "谷歌云CEO Thomas Kurian宣布，通用工作智能体Gemini Agent面向全球所有规模企业全面开放，并同步推出团队子智能体Minis。Gemini Agent支持跨Workspace、Slack、CLI等多入口任务分发，Minis具备独立企业身份与权限边界。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "originalTitle": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "OpenAI自研Git后端Pando支撑单体仓库",
+      "summary": "OpenAI介绍自研Git后端系统Pando，兼容标准Git协议与客户端，通过流式验证写入、引用版本化与因果一致性模型降低高并发推送延迟。Pando目前支撑OpenAI单体仓库全部开发活动，每天提供近1PB的Git数据，推送延迟中位数降低近80%。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "originalTitle": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+      "score": 10,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "黄仁勋称英伟达将保留AI云系统所有权",
+      "summary": "英伟达CEO黄仁勋表示，英伟达将“保留”AI云系统的所有权，以打击芯片走私。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "publishedAt": "2026-12-10T21:28:16.000Z",
+      "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "score": 6.9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "AMD与ComfyUI合作提升Radeon视频生成速度",
+      "summary": "AMD展示与开源AI引擎ComfyUI的合作成果，Radeon AI PRO R9700专业显卡在视频、图片、音乐生成上大幅提速。其中MiniMax H3模型视频生成用时从5分20秒缩短至2分54秒，提速84%。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/040/622.htm",
+      "publishedAt": "2026-12-11T09:36:51.000Z",
+      "originalTitle": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "谷歌将新Gemini转写模型内置到应用中",
+      "summary": "谷歌推出新的Gemini转写模型，并直接内置在Gemini应用里。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "publishedAt": "2026-12-10T19:29:32.000Z",
+      "originalTitle": "Google’s new Gemini transcription models are built right into the app",
+      "score": 4.9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Chrome中的Gemini可自动应用已保存技能",
+      "summary": "谷歌宣布让Chrome中创建和使用技能更便捷，技能是可复用的指令集，用于让Gemini一致地执行特定任务。Chrome现在可自动应用技能，用户还能通过对话让Gemini创建技能。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "publishedAt": "2026-12-10T18:49:39.000Z",
+      "originalTitle": "Gemini in Chrome can now automatically apply saved AI skills",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Nscale的Anthropic数据中心因融资暂停",
+      "summary": "Nscale正为其西弗吉尼亚州8吉瓦数据中心寻求融资，目前该项目已被搁置。公司表示已开始对Monarch Compute Campus的工作进行受控缩减，在解决项目融资期间工作预计暂时暂停。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "publishedAt": "2026-12-10T14:58:02.000Z",
+      "originalTitle": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "六国边境系统漏洞泄露奥尔特曼等人护照信息",
+      "summary": "尼日利亚等六国边境管理系统曝出严重安全漏洞，数百万旅客的护照、签证及个人信息面临泄露风险，受影响者包括OpenAI CEO萨姆·奥尔特曼、比尔·盖茨等。研究员发现攻击者无需注册或身份验证即可访问系统后台。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/040/612.htm",
+      "publishedAt": "2026-12-11T09:33:43.000Z",
+      "originalTitle": "尼日利亚等六国边境系统被曝漏洞：OpenAI 奥尔特曼、微软比尔 · 盖茨护照信息遭泄露",
+      "score": 6,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "高德联合北京天文馆发布AI星空地图",
+      "summary": "高德地图联合北京天文馆发布AI星空地图，覆盖全部88个星座及近3000颗恒星，支持全模态交互。用户将手机举向天空转动镜头，即可看到与实景结合的星座名称与连线，并可用自然语言提问。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/040/620.htm",
+      "publishedAt": "2026-12-11T09:35:17.000Z",
+      "originalTitle": "高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "AI agent Instinct在WhatsApp移除前推出自有应用",
+      "summary": "AI初创公司Instinct CEO Noah Shinn表示，公司的个人智能体将被WhatsApp移除，因此Instinct推出自有应用。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
+      "originalTitle": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "score": 8.6,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
