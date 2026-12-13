@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-13T09:14:47.426Z",
+  "date": "2026-12-13",
+  "stats": {
+    "raw": 155,
+    "inWindow": 93,
+    "relevant": 19,
+    "deduped": 19,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4418,
+    "completion_tokens": 782,
+    "total_tokens": 5200,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4418
+  },
+  "items": [
+    {
+      "category": "产品发布",
+      "title": "OpenAI发布GPT-6.3 Astra，傅盛称5分钟做出网页版王者荣耀",
+      "summary": "OpenAI发布全新旗舰模型GPT-6.3 Astra，官方称其在编程、视觉设计和专业工作领域拓展能力边界。猎豹移动CEO傅盛称，该模型5分钟交付具备基本战斗系统的网页版《王者荣耀》。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/165.htm",
+      "publishedAt": "2026-12-13T07:06:11.000Z",
+      "originalTitle": "20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "OpenAI据报11月营收大幅不及目标",
+      "summary": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，增长较夏末和初秋明显放缓。其企业产品销售额比公司营收目标低42%，消费者订阅也未达标。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "originalTitle": "OpenAI reportedly sees major revenue slowdown",
+      "score": 5.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "融资收购",
+      "title": "三星考虑向韩国AI芯片企业Rebellions投资约3000亿韩元",
+      "summary": "据韩媒报道，三星电子正考虑向韩国AI芯片设计企业Rebellions投资约3000亿韩元以获取股权。此次投资可能将Rebellions估值推至5万亿韩元，交易条件尚未最终确定。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/175.htm",
+      "publishedAt": "2026-12-13T07:31:42.000Z",
+      "originalTitle": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "DeepSeek、Kimi、MiniMax等多家大模型厂商与华为昇腾合作",
+      "summary": "在2026昇腾开源软件大会上，除DeepSeek外，多家大模型厂商围绕算子、推理、训练适配及超节点与昇腾合作。MiniMax M4联合昇腾技术使单Token所需KV容量下降4倍。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/108.htm",
+      "publishedAt": "2026-12-13T02:53:45.000Z",
+      "originalTitle": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "MiniMax M Plan订阅上线DeepSeek Flash模型",
+      "summary": "MiniMax宣布M Plan订阅套餐除自有模型外，正式支持自部署的DeepSeek Flash模型，用户可在MiniMax Code及Agent工具中直接使用。官方称其比M4单独运行节省约72-77%。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/188.htm",
+      "publishedAt": "2026-12-13T08:34:13.000Z",
+      "originalTitle": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "OECD报告：全球仅6%成年人每天在工作中使用生成式AI",
+      "summary": "OECD联合谷歌和Ipsos对62国逾7万名受访者调查发现，仅6%成年人每天在工作中使用AI，使用AI者中仅五分之一用于最重要工作任务。OECD估计当前普及率或使年度生产率增长提高0.2到0.6个百分点。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/115.htm",
+      "publishedAt": "2026-12-13T03:33:41.000Z",
+      "originalTitle": "OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "SK集团会长崔泰源驳斥AI泡沫论，预测存储需求强劲",
+      "summary": "SK集团会长崔泰源在首尔研讨会上驳斥AI泡沫担忧，预测AI与存储半导体需求均将保持强劲。他认为AI智能体和人形机器人兴起正使IT需求与人口数量脱钩。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/182.htm",
+      "publishedAt": "2026-12-13T07:56:52.000Z",
+      "originalTitle": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "软通动力联合华为发布首个基于MindAgent的智能体一体机",
+      "summary": "在2026昇腾开源软件大会上，软通动力联合华为发布首个基于MindAgent的智能体一体机。该一体机基础设施层采用基于昇腾950系列的AI服务器。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/172.htm",
+      "publishedAt": "2026-12-13T07:25:42.000Z",
+      "originalTitle": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "前OpenAI与Anthropic安全员工转向立法机构推动监管",
+      "summary": "一名Anthropic前安全员工和一名OpenAI前安全员工宣布，计划将AI安全方面的努力从实验室转向立法领域。他们是越来越多认为需在实验室外推动AI安全的业内人士的一部分。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "华为昇腾称“国芯训国模”是必经之路，头部模型适配提速",
+      "summary": "华为昇腾发言人表示，昇腾与DeepSeek合作已覆盖训练加速算子、通信算子到推理部署全链路，联合推出开源算子库。在其标杆效应下，更多头部大模型厂商推进适配。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/169.htm",
+      "publishedAt": "2026-12-13T07:17:33.000Z",
+      "originalTitle": "华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速",
+      "score": 6,
+      "bodyMethod": "rss"
+    }
+  ]
+}
