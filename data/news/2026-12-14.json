@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-14T09:38:12.904Z",
+  "date": "2026-12-14",
+  "stats": {
+    "raw": 155,
+    "inWindow": 90,
+    "relevant": 21,
+    "deduped": 21,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4411,
+    "completion_tokens": 755,
+    "total_tokens": 5166,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4411
+  },
+  "items": [
+    {
+      "category": "研究",
+      "title": "Arena周榜：GPT-6.3 Astra前端榜登顶",
+      "summary": "Arena第50周大模型榜单更新，OpenAI于12月13日发布的GPT-6.3 Astra首秀以1951分登顶前端开发榜，并以1385.0分位列智能体榜第2。MiniMax M4前端开发榜首秀1733分，杀入第13名。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/580.htm",
+      "publishedAt": "2026-12-14T08:03:55.000Z",
+      "originalTitle": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "韩国推出全民AI免费服务",
+      "summary": "SK电讯、KT和Kakao发布韩国政府支持的AI服务，让全国民众免费使用本土研发的人工智能，无需下载专属App。用户可通过电话、短信、KakaoTalk及电视等方式接入。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/514.htm",
+      "publishedAt": "2026-12-14T06:46:49.000Z",
+      "originalTitle": "韩国推出“全民 AI”免费服务：基于本土大模型，不装 App 也能用",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "Gemini 4缓存写入明年起涨价",
+      "summary": "谷歌Gemini API文档显示，2027年1月12日起Gemini 4全系模型缓存写入按基础输入价的1.25倍计费，覆盖Neon、Carbon、Hydrogen与Argon四档。缓存读取价格维持不变。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/645.htm",
+      "publishedAt": "2026-12-14T09:27:12.000Z",
+      "originalTitle": "谷歌 AI 模型 Gemini 4 明年 1 月 12 日起对缓存写入涨价，按基础输入 1.25 倍计价",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "豆包系统级智能体服务下线",
+      "summary": "豆包手机助手团队公告称因功能调整，将于今晚22点下线系统级智能体服务，涉及努比亚M153和NaviX Ultra两款机型。博主称GUI Agent暂时下架，还有机会打复活赛。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/491.htm",
+      "publishedAt": "2026-12-14T06:20:17.000Z",
+      "originalTitle": "豆包系统级智能体服务下线，消息称 GUI Agent 有机会打复活赛",
+      "score": 10,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "比亚迪海狮08 OTA上线迪迪虾",
+      "summary": "比亚迪公布海狮08首次OTA更新，新增15项功能、优化8项，核心为汽车行业首个超级AI智能体迪迪虾上车。该智能体支持七分屏与全屏显示，集中AI空间、人设、技能等入口。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/563.htm",
+      "publishedAt": "2026-12-14T07:26:06.000Z",
+      "originalTitle": "比亚迪海狮 08 首次 OTA 升级：汽车行业首个超级 AI 智能体迪迪虾上车",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "赛力斯发布物理AI品牌AIROB",
+      "summary": "赛力斯发布物理AI品牌AIROB，由AI与ROBOT缩合而成，称要把整车验证的工程能力迁移到更多机器人形态。12月17日AIROB将发布首款消费级四足机器人。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/560.htm",
+      "publishedAt": "2026-12-14T07:18:37.000Z",
+      "originalTitle": "赛力斯发布物理 AI 品牌 AIROB，12 月 17 日将发布首款消费级四足机器人",
+      "score": 9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "亦庄人形机器人半马取消遥控",
+      "summary": "北京亦庄宣布2027年4月18日举办人形机器人半程马拉松，竞速组取消遥控操作，感知、决策、执行须由机器人自己完成。新规取消备用机器人，每台须独立跑完全程。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/611.htm",
+      "publishedAt": "2026-12-14T08:10:36.000Z",
+      "originalTitle": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "王晓刚称机器人ChatGPT时刻或提前",
+      "summary": "大晓机器人董事长王晓刚在WAIC HONG KONG期间表示，人形机器人“ChatGPT时刻”可能大幅提前，此前他预测在2027年底。他称机器人可通过自主学习一两天掌握新任务。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-14T10:34:46.000Z",
+      "originalTitle": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
+      "score": 10,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "微软承认AI审核误封GTA6玩家",
+      "summary": "微软承认XBOX平台AI审核工具导致部分《GTA6》玩家账号被误封，因工具无法区分玩家主动发布的粗口言论与成就记录。微软称已修复并解封。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/041/634.htm",
+      "publishedAt": "2026-12-14T08:51:10.000Z",
+      "originalTitle": "微软回应 XBOX 玩家解锁《GTA6》第二章成就后遭封禁：AI 审核工具误判，已修复并解封",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "Anthropic调查49万Claude用户",
+      "summary": "Anthropic公布一项调查结果，询问490,074名Claude和Claude Code用户AI如何影响其生活以及希望公司做什么。Anthropic称这是“史上最大规模的定性研究”。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "originalTitle": "Claude users’ biggest request is AI safety",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
