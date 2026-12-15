@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-15T15:35:31.693Z",
+  "date": "2026-12-15",
+  "stats": {
+    "raw": 155,
+    "inWindow": 109,
+    "relevant": 38,
+    "deduped": 38,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3632,
+    "completion_tokens": 692,
+    "total_tokens": 4324,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3632
+  },
+  "items": [
+    {
+      "category": "行业",
+      "title": "OpenAI为ChatGPT搭建广告体系，年化收入达10亿美元",
+      "summary": "OpenAI为ChatGPT构建基于大模型编排的对话式广告系统，广告选择与答案生成解耦。上线不足200天，年化营收达10亿美元，服务超10万家广告主。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "originalTitle": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+      "score": 12.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "甲骨文提前交付OpenAI超级数据中心",
+      "summary": "甲骨文联席CEO透露，得州阿比林数据中心已全面交付，部署45.5万颗GB200芯片，IT负载达832MW。本季度大部分GPU交付提前六周，二季度资本开支前置至310亿美元。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/042/490.htm",
+      "publishedAt": "2026-12-15T15:01:42.000Z",
+      "originalTitle": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+      "score": 7,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "谷歌向全球免费用户开放Gemini Live智能体功能",
+      "summary": "谷歌宣布向Android和iOS全球用户免费开放Gemini Live高级智能体功能，支持70多种语言和方言。用户可同时委派多项任务，并在后台执行期间继续对话。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/042/492.htm",
+      "publishedAt": "2026-12-15T15:03:48.000Z",
+      "originalTitle": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+      "score": 10,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "英伟达据报暂停向中国出货部分AI芯片",
+      "summary": "路透社援引匿名消息源报道，英伟达暂停向中国出货部分AI芯片，尽管按现行美国出口管制法律这些芯片在技术上允许销售。报道称此举或与一系列调查有关。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "publishedAt": "2026-12-15T15:11:14.000Z",
+      "originalTitle": "Nvidia reportedly pauses AI chip shipments to China",
+      "score": 8.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "英国CMA要求WhatsApp允许第三方AI智能体",
+      "summary": "英国竞争监管机构要求Meta允许第三方AI智能体接入WhatsApp。此前Instinct称其智能体在12月14日后不得不停止为该应用用户提供服务。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "publishedAt": "2026-12-15T12:41:58.000Z",
+      "originalTitle": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "score": 6.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "郭明錤预测OpenAI首款AI硬件2027年Q2量产",
+      "summary": "郭明錤预计OpenAI首款消费级AI硬件量产推迟至2027年第二季度，全年出货600万至700万台。目标为发售一年后累计出货1000万台。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/042/393.htm",
+      "publishedAt": "2026-12-15T10:54:57.000Z",
+      "originalTitle": "郭明錤预测 OpenAI 首款消费级 AI 硬件 2027 年 Q2 量产，全年出货 600~700 万台",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "开源",
+      "title": "谷歌发布A2UI 1.0，支持双向函数调用",
+      "summary": "谷歌生成式UI开放协议A2UI发布1.0正式版，支持智能体直接输出表单、图表等交互式界面组件。核心更新包括双向函数调用、协议原生无障碍支持和重新设计的传输格式。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "originalTitle": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
+      "score": 7,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "Gartner预测2027年全球智能机器人收入达540亿美元",
+      "summary": "Gartner预计2027年全球企业级智能机器人软件、硬件及服务总营收达540亿美元，较2026年的420亿美元增长28.6%。该机构预测2029年多功能机器人市场份额将达45%。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/042/392.htm",
+      "publishedAt": "2026-12-15T10:54:33.000Z",
+      "originalTitle": "Gartner 预测：2027 年全球智能机器人收入将达 540 亿美元",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "融资收购",
+      "title": "Freebuff完成1500万美元A轮融资",
+      "summary": "Y Combinator支持的初创公司Freebuff完成1500万美元A轮融资，提供广告支持的AI助手和编程智能体。该公司用文字广告支付模型使用费用，而非订阅制。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "originalTitle": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "score": 7.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "OpenAI称ChatGPT将用Skydive更快操作电脑",
+      "summary": "OpenAI宣称ChatGPT将借助Skydive以比用户更快的速度操作电脑。该产品属于OpenAI面向消费者的智能体产品线。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "originalTitle": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "score": 6.9,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
