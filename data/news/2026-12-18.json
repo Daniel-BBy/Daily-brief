@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-18T00:54:13.185Z",
+  "date": "2026-12-18",
+  "stats": {
+    "raw": 155,
+    "inWindow": 130,
+    "relevant": 51,
+    "deduped": 51,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3848,
+    "completion_tokens": 874,
+    "total_tokens": 4722,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3848
+  },
+  "items": [
+    {
+      "category": "研究",
+      "title": "Anthropic 披露内部 4.3 万个 Agent 并行运行",
+      "summary": "Anthropic Institute 发布基于过去八个月内部运行数据与受控实验的报告，其内部 Agent 平台同时运行约 4.3 万个 Agent，约为 5300 名员工的 8 倍。报告称百 Agent 团队收敛速度为十 Agent 的 10 倍，Token 成本仅增 14%。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-17T10:10:02.000Z",
+      "originalTitle": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+      "score": 11,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "融资收购",
+      "title": "英伟达承诺维持 Hugging Face 中立性",
+      "summary": "英伟达企业 AI 产品副总裁博伊塔诺表示，为打消外界对近 130 亿美元收购 Hugging Face 的疑虑，公司将维持后者中立性。他称政策制定者与公司沟通意愿并无变化，关键是让人们信任这项技术。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/043/806.htm",
+      "publishedAt": "2026-12-17T23:51:33.000Z",
+      "originalTitle": "近 130 亿美元收购引外界疑虑，英伟达承诺将维持 Hugging Face 中立性",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "摩根大通为近 1.1 万名顾问各配 25 个智能体",
+      "summary": "摩根大通推出全新 AI 平台，近 1.1 万名财富管理顾问每人可分到 25 个专业智能体，用于贷款审批、投资组合分析、信托管理和税务策略制定等。这些智能体还能参考顶尖银行家的工作方式提供建议。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/043/779.htm",
+      "publishedAt": "2026-12-17T15:22:31.000Z",
+      "originalTitle": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
+      "score": 10,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "谷歌联手英伟达苹果英特尔加速端侧推理",
+      "summary": "谷歌宣布携手英伟达、苹果、英特尔增强跨平台端侧推理运行时 LiteRT，让 Gemma 4 在电脑上跑得更快更省电。LiteRT 新增三个桌面加速后端，开发者通过同一套可移植 API 调用，无需厂商专属改写。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/043/801.htm",
+      "publishedAt": "2026-12-17T23:24:32.000Z",
+      "originalTitle": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "开源",
+      "title": "DeepMind 开源生物学大模型 CellGemma",
+      "summary": "Google DeepMind 开源生物学基础模型 CellGemma，可预测细胞在药物、基因编辑、免疫信号或临床治疗干预后基因表达的变化。模型基于 Gemma 4 E4B 架构，权重采用 Apache 2.0 许可证发布，训练数据覆盖超 5.64 亿细胞状态。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "originalTitle": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "score": 9.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Mistral 发布两款开放权重模型",
+      "summary": "法国 AI 初创公司 Mistral 发布 Mistral Nano 与 Mistral Flash 5 两款开放权重模型。其科学副总裁 Pierre Stock 称，后者与 DeepSeek 本周早些时候发布的最新模型水平相当。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "publishedAt": "2026-12-17T18:29:37.000Z",
+      "originalTitle": "Mistral takes aim at China’s open AI dominance with two new models",
+      "score": 7.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "OpenAI 发布电脑操作智能体 Skydive",
+      "summary": "OpenAI 发布替人操作电脑的 AI 智能体助手 Skydive，基于 GPT-6.1 Terra，可听用户语音或文字指令在电脑应用中操作，如处理邮件、编辑设计稿。OpenAI 称其在电脑操作基准测试 OSWorld 2.1 上有测试数据。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "publishedAt": "2026-12-17T09:34:39.000Z",
+      "originalTitle": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "豆包座舱助手双擎版发布并首次车端部署",
+      "summary": "火山引擎发布豆包座舱助手双擎版，将豆包大模型首次在车载端侧部署，构建端侧 AI 引擎并与云端引擎协同。AIVA ME7 成为首搭车型，实现无唤醒词持续交互与端侧多模态感知。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-17T20:16:22.000Z",
+      "originalTitle": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+      "score": 9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "DeepSeek 开源昇腾推理代码后国产芯片协同升温",
+      "summary": "DeepSeek 开源其在华为昇腾平台上的生产级推理代码，并披露国产算力已在真实生产环境承接大规模用户流量。IDC 数据显示，国产 AI 芯片厂商在中国市场出货量份额从 2025 年约 41% 升至 2026 年上半年 63.9%。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "publishedAt": "2026-12-17T10:54:26.000Z",
+      "originalTitle": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "用户将 GPT-6.3 Astra 改造成监控机器走红",
+      "summary": "The Verge 报道，人们正在把 GPT-6.3 Astra 改造成监控机器并在网络上走红。报道将其归入 AI 与 OpenAI 相关话题。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "originalTitle": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "score": 5.9,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
