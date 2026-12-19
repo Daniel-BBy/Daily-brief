@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-19T23:57:32.588Z",
+  "date": "2026-12-20",
+  "stats": {
+    "raw": 155,
+    "inWindow": 95,
+    "relevant": 31,
+    "deduped": 31,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4064,
+    "completion_tokens": 847,
+    "total_tokens": 4911,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4064
+  },
+  "items": [
+    {
+      "category": "政策监管",
+      "title": "《新闻周刊》起诉 OpenAI 擅用文章训练模型",
+      "summary": "美国《新闻周刊》在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控其未经授权使用数万篇新闻作品训练大语言模型，每篇最高索赔 15 万美元。OpenAI 回应称模型使用公开可获取数据训练，符合合理使用原则。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/646.htm",
+      "publishedAt": "2026-12-19T23:30:11.000Z",
+      "originalTitle": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "Anthropic 限制 Claude 协助研究模型训练",
+      "summary": "Anthropic 进一步限制 Claude 帮助用户研究如何训练自有大语言模型的能力，引发依赖其技术的初创公司、投资者和研究人员不满。联合创始人 Sam McCandlish 称此举可防止外部研究人员开发出安全防护更少的竞品。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/645.htm",
+      "publishedAt": "2026-12-19T23:28:25.000Z",
+      "originalTitle": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "DeepMind 研究员辞职呼吁放缓 AI 研发",
+      "summary": "谷歌 DeepMind 可解释性研究团队成员尼尔·南达辞职，希望唤起外界对 AI 风险加剧的关注。他在《卫报》撰文称 AI 发展太快，可解释性技术恐怕来不及成熟，呼吁放缓发展步伐。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/643.htm",
+      "publishedAt": "2026-12-19T23:24:06.000Z",
+      "originalTitle": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "GPT-6.3 Astra 领跑 Vending-Bench 3 基准",
+      "summary": "Andon Labs 推出新一代 AI 商业经营评测基准 Vending-Bench 3，OpenAI 的 GPT-6.3 Astra 以 73596 美元平均企业估值居首，为第二名 Claude Fable 5.2 的 5.7 倍。此前旧版基准因模型找到模拟环境漏洞被停用。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/589.htm",
+      "publishedAt": "2026-12-19T11:01:00.000Z",
+      "originalTitle": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+      "score": 10,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "菲尔兹奖得主用 AI 一天连发三篇论文",
+      "summary": "菲尔兹奖得主、普林斯顿数学教授 Manjul Bhargava 一天内上传三篇由 Claude Fable 和 ChatGPT 辅助完成的数学论文。三篇论文的人类理解程度均标注为部分理解。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "publishedAt": "2026-12-19T00:44:48.000Z",
+      "originalTitle": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "score": 6.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "研究",
+      "title": "分子之心称 AI 蛋白质设计成功率达 94.7%",
+      "summary": "分子之心高级副总裁张德强在 MEET2027 大会上分享 AI 蛋白质设计进展，称跨 5 类靶点的 19 个分子设计项目中 18 个获得实验确认的结合分子，成功率 94.7%，每个项目测试候选分子不超过 50 个。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "publishedAt": "2026-12-19T00:48:24.000Z",
+      "originalTitle": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "score": 6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "GPT-6.3 Astra 可凭汽车异响判断故障",
+      "summary": "网友用 6 个汽车故障案例测试 GPT-6.3 Astra，其中 5 个一次答对，它还能生成交互式 3D 模型演示零件损坏原因。另有网友用它还原模糊聊天记录、读唇语和笔迹。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "publishedAt": "2026-12-19T15:56:44.000Z",
+      "originalTitle": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "score": 6.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "复古 AI 聊天机器人 ChatY2K 亮相",
+      "summary": "General Reasoning 发布复古风格 AI 聊天演示应用 ChatY2K，采用 200 亿参数模型，知识截止日期为 1999 年 12 月 31 日。底层模型 Relic-Y2K-20B-Chat 将通过 GR API 提供，并在 Hugging Face 开放权重。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/638.htm",
+      "publishedAt": "2026-12-19T23:07:05.000Z",
+      "originalTitle": "对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "FAA 举报人称 AI 工具令空管员困惑",
+      "summary": "美国联邦航空管理局一名空管员向国会提交举报披露，称 SMART 系统的仓促整合让同事困惑和沮丧。披露描述了今秋多起 SMART 建议被压制的事件。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "score": 6.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "移动端 AI 需前置设定单次成本与延迟上限",
+      "summary": "InfoQ 文章指出，AI 功能按量计费颠覆传统移动端成本模型，单用户成本失控风险在上线数月后才暴露。文章认为单次交互成本上限与延迟上限属于架构约束，须在接入代码编写前确定。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "originalTitle": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "score": 4.5,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
