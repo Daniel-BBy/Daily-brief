@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-12-21T00:36:16.866Z",
+  "date": "2026-12-21",
+  "stats": {
+    "raw": 155,
+    "inWindow": 95,
+    "relevant": 24,
+    "deduped": 24,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4399,
+    "completion_tokens": 757,
+    "total_tokens": 5156,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4399
+  },
+  "items": [
+    {
+      "category": "行业",
+      "title": "英伟达回应Anthropic限制AI研究",
+      "summary": "Anthropic宣布扩大针对AI研究的安全限制措施后，英伟达官方账号发文称“试图限制研究让我们感到困惑”，并配上黄仁勋受访视频。黄仁勋在视频中表示，开源是许多行业参与AI革命的必要条件，马斯克留言表示赞同。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/836.htm",
+      "publishedAt": "2026-12-20T14:45:04.000Z",
+      "originalTitle": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
+      "score": 9.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "纳德拉呼吁前沿AI优先供给网络安全防御",
+      "summary": "微软CEO纳德拉呼吁让网络安全防御人员优先使用最先进AI技术并按成本价提供，警告AI发现漏洞的速度已超过企业修复速度。他提议构建整合多款顶尖AI模型的网络安全系统，并呼吁制定行业标准与经济激励。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/851.htm",
+      "publishedAt": "2026-12-20T23:21:24.000Z",
+      "originalTitle": "微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供",
+      "score": 6,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "优必选发布Thinker-RSI人形机器人框架",
+      "summary": "优必选推出Thinker-RSI框架，将递归自我改进引入人形机器人全身控制，机器人在行动前预测世界变化、执行中根据实测结果纠错。该框架采用三层架构，抓放成功率从6%升至44%。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/790.htm",
+      "publishedAt": "2026-12-20T10:02:48.000Z",
+      "originalTitle": "优必选发布 Thinker-RSI 人形机器人自进化框架，抓放成功率从 6% 升至 44%",
+      "score": 7.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "华硕将推出人形机器人",
+      "summary": "华硕董事长施崇棠表示，物理AI将是下一波重要发展，华硕将推出人形机器人，并已成立机器人事业群。他还称华硕将推出AI智能体PC，并持续扩大ROG电竞品牌。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/824.htm",
+      "publishedAt": "2026-12-20T13:12:51.000Z",
+      "originalTitle": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
+      "score": 9.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "OpenAI称解决另一千禧年数学难题",
+      "summary": "The Verge报道，OpenAI声称已解决另一个著名的千禧年数学难题。报道将此事归入AI与科学领域。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "score": 4.9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "开发者将DLSS 5搬进浏览器",
+      "summary": "独立开发者帕维尔在自研浏览器MegaBrowser中直接运行英伟达DLSS 5神经渲染技术，网页游戏无需单独适配即可自动启用。该项目获英伟达DLSS研发人员爱德华·刘肯定，其评论“终于有人试了”。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/044/856.htm",
+      "publishedAt": "2026-12-20T23:39:36.000Z",
+      "originalTitle": "独立开发者将 DLSS 5 搬进浏览器，获英伟达 DLSS 研发人员认可",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "面壁姚远称端侧AI已至撞线前夜",
+      "summary": "面壁智能联席首席科学家姚远在MEET2027演讲中判断，智能会走向与计算相似的终局，当智能密度撞上用户需求水位线就会跨入端侧通用智能新时代。他表示现在正是端侧智能撞线的前夜。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "publishedAt": "2026-12-20T13:21:15.000Z",
+      "originalTitle": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "score": 6.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "赛力斯物理AI助手进入试点部署",
+      "summary": "赛力斯自主研发并与火山引擎联合开发的R11机器人，已在问界门店承担迎宾、引导和车型讲解工作，走完门店工程验证进入试点部署阶段。赛力斯旗下物理AI品牌AIROB正将多模态交互能力拓展至客厅场景。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "publishedAt": "2026-12-20T09:19:59.000Z",
+      "originalTitle": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "score": 6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Elad Gil长文预警2027年AI加速",
+      "summary": "硅谷风投人Elad Gil发布长文，称按AI使用深度世界分化为普通聊天用户、AI原生加速者与前沿实验室内部人员。他判断2027年将陷入疯狂加速，弱形式的递归自我改进正越来越近。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "publishedAt": "2026-12-20T12:47:42.000Z",
+      "originalTitle": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "score": 8.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "Gemini聊天标题可被他人获取",
+      "summary": "一名研究者对gemini.google.com进行IDOR检查时发现，Gemini会主动发送聊天ID，并在任务运行期间附带聊天标题。该问题涉及Google AI聊天应用的数据访问。",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "publishedAt": "2026-12-20T19:52:05.000Z",
+      "originalTitle": "I got a live feed of everyone's Gemini chat titles",
+      "score": 6.2,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
