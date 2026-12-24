@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-24T01:42:40.005Z",
+  "date": "2026-12-24",
+  "stats": {
+    "raw": 155,
+    "inWindow": 115,
+    "relevant": 48,
+    "deduped": 48,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3597,
+    "completion_tokens": 749,
+    "total_tokens": 4346,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3597
+  },
+  "items": [
+    {
+      "category": "融资收购",
+      "title": "OpenAI 明年算力账单至少 900 亿美元",
+      "summary": "OpenAI 预计 2027 年至少需支付 900 亿美元算力费用，2028 年增至 1200 亿至 1600 亿美元。公司面临财务负担、营收增速放缓与投资者压力，或被迫加快 IPO 步伐。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/046/613.htm",
+      "publishedAt": "2026-12-23T23:02:36.000Z",
+      "originalTitle": "明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市步伐",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "Anthropic 内部智能体监管评估披露细节",
+      "summary": "Anthropic 员工及两份独立研究报告披露，公司日常运转高度依赖数以万计的 AI 智能体，人类员工正努力跟上。员工称数千名人类员工管理着规模是自身 10 倍的智能体“影子公司”。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/046/617.htm",
+      "publishedAt": "2026-12-23T23:14:09.000Z",
+      "originalTitle": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "Figure AI 建成 400 台机器人闭环训练设施",
+      "summary": "Figure AI 公布 The Loop 实验，400 台 Figure 03 在统一厨房场景中持续执行洗碗和收纳任务。系统每 5 分钟汇总经验微调模型，再推送回整个机器人阵列。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-23T16:24:07.000Z",
+      "originalTitle": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "Altman 提议设立新联邦机构监管 AI",
+      "summary": "OpenAI 联合创始人兼 CEO Sam Altman 呼吁美国政府设立新联邦机构，保护公众免受 AI 伤害并确保人们从技术中受益。他在 X 上称这是 AI 的紧急时刻。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "originalTitle": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "score": 6.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Cloudflare 称 AI 攻击致响应呼叫激增 3000%",
+      "summary": "Cloudflare 表示，自 12 月 1 日以来其网络攻击响应团队的呼叫量增加了 3000%。黑客越来越多地使用自主 AI 工具实施攻击。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "originalTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "score": 6.1,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Mistral CEO 炮轰 Anthropic 封闭研究政策",
+      "summary": "Mistral AI 联合创始人兼 CEO Arthur Mensch 在 X 上公开质疑 Anthropic 新版 Opus 模型的封闭研究政策。他援引 Chinchilla 论文，讽刺其限制外部预训练研究。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/pfm1zFMOuKRAK03BpgrG?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-23T14:44:22.000Z",
+      "originalTitle": "“用自己的猫对抗你们的神！”Mistral CEO 炮轰 Anthropic：当年靠开源学，如今搞限制？",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "开源",
+      "title": "英伟达发布 Nemotron Dory2.0 4B 模型",
+      "summary": "NVIDIA-Nemotron-Labs-Dory2.0-4B 为 4B 参数循环混合 GDP 语言模型，支持最长 256K token 上下文。该模型以 BF16 GGUF 形式发布，采用 OpenMDW 1.1 许可。",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "publishedAt": "2026-12-24T00:49:37.000Z",
+      "originalTitle": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "score": 6.7,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "ChatGPT 应用将停止支持 Intel Mac",
+      "summary": "OpenAI 宣布 2027 年 1 月 15 日起停止对 Intel 芯片 Mac 上 ChatGPT 桌面应用、Codex 命令行界面及 IDE 扩展的官方支持。现有安装不会被禁用。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/046/611.htm",
+      "publishedAt": "2026-12-23T22:51:15.000Z",
+      "originalTitle": "OpenAI ChatGPT AI 应用明年 1 月 15 日起不再支持 Intel Mac",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "凌迪科技为英伟达仿真引擎提供求解器",
+      "summary": "英伟达、Google DeepMind 与 Disney Research 共同开发的开源物理仿真引擎 Newton 中，SolverStyle3D 迎来重大升级。该求解器由凌迪科技提供，是 Newton 形变体仿真方向唯一公开合作引擎方。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "publishedAt": "2026-12-23T05:39:19.000Z",
+      "originalTitle": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "score": 5.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "研究",
+      "title": "Claude 被指拒绝执行大量数学任务",
+      "summary": "The Verge 报道称，Claude 目前拒绝执行大量数学任务。报道将其归类为 AI 与科学相关议题。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "publishedAt": "2026-12-23T15:13:22.000Z",
+      "originalTitle": "Claude is refusing to do a ton of math now",
+      "score": 5.4,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
