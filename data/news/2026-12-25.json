@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-25T01:33:36.269Z",
+  "date": "2026-12-25",
+  "stats": {
+    "raw": 155,
+    "inWindow": 112,
+    "relevant": 34,
+    "deduped": 34,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4511,
+    "completion_tokens": 788,
+    "total_tokens": 5299,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4511
+  },
+  "items": [
+    {
+      "category": "行业",
+      "title": "马斯克拟投1640亿美元建4座AI数据中心",
+      "summary": "SpaceX计划投资1640亿美元在美国建设4个超大规模数据中心，承诺创造10500个建筑和承包商岗位。亚利桑那州科奇斯县一座500亿美元数据中心的听证会持续10小时，居民担忧生态破坏与污染。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/268.htm",
+      "publishedAt": "2026-12-25T00:46:39.000Z",
+      "originalTitle": "马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "新加坡医疗系统遭AI网络攻击110万人信息泄露",
+      "summary": "新加坡国家医疗集团NHG Health与Synapxe称，攻击者通过反馈调查应用程序获取访问权限，约110万人受影响。攻击者曾于2026年8月和9月三次入侵其CRM系统，泄露信息包括姓名、联系方式、NRIC和年龄。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/257.htm",
+      "publishedAt": "2026-12-24T23:59:45.000Z",
+      "originalTitle": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "OpenAI更新研究加速报告称模型能力提升加快",
+      "summary": "OpenAI更新《研究加速：参差不齐的能力前沿》报告，将7款未公开内部模型纳入OpenAI ECI统计。该指数最高得分2025年上涨约9分，2026年进一步上涨约22分。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/226.htm",
+      "publishedAt": "2026-12-24T14:58:54.000Z",
+      "originalTitle": "OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快",
+      "score": 7.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "微软用AI智能体重构Win11照片应用",
+      "summary": "微软称团队利用AI智能体重构Windows 11内置照片应用的部分功能，大部分前端代码由AI智能体编写。项目始于3月黑客马拉松，一周完成首个可运行版本，最初采用Claude Code，5月起转向GitHub Copilot。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/245.htm",
+      "publishedAt": "2026-12-24T23:06:38.000Z",
+      "originalTitle": "承诺“100% 原生化”转头却用 AI 搓出 WebView2 应用：微软重构 Win11 照片应用，大部分前端代码由人工智能编写",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "国产模型MMFold抗体结构预测首选成功率达82%",
+      "summary": "在FoldBench全部172个抗体-抗原界面上，MMFold首选预测成功率达82.0%，其中43.6%达到高质量标准。在相同160个界面上，其Top-1成功率达83.8%。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "publishedAt": "2026-12-24T09:46:28.000Z",
+      "originalTitle": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "score": 6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "面壁智能发布MiniCPM-o 5.5并调整愿景",
+      "summary": "面壁智能将愿景从“AGI for Lives”调整为“AI for Lives”，同步发布全双工全模态模型MiniCPM-o 5.5（35B-A3B MoE），已实现在iPad端实时运行。公司还披露ForgeTrain训练框架已投入实际预训练。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-24T18:13:11.000Z",
+      "originalTitle": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+      "score": 5.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "华为乾崑智驾2026年80亿投入云端训练与算力",
+      "summary": "华为乾崑智驾2026年将200亿研发投入中的80亿投入云端训练与算力。华为目前总算力为60EFLOPS，技术专家称未来对算力的要求会是倍数级增长。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/206.htm",
+      "publishedAt": "2026-12-24T14:09:18.000Z",
+      "originalTitle": "算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力",
+      "score": 7.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "具身智能",
+      "title": "亮源新创发布通用机器人操作模型LightManip-0",
+      "summary": "全栈通用具身智能基础模型公司亮源新创发布通用机器人操作模型LightManip-0，沿用自回归技术路线。该模型瞄准机器人高频闭环控制、端侧运行效率与跨本体零样本泛化。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "publishedAt": "2026-12-24T06:59:29.000Z",
+      "originalTitle": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "score": 6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "OpenAI筹建AI转型学院年薪超40万美元招校长",
+      "summary": "OpenAI发布招聘启事，筹建“AI转型学院”并公开招聘全球负责人，年薪最高40.5万美元另有股权激励。该职位位于旧金山，隶属技术成功团队，不承担销售指标。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/260.htm",
+      "publishedAt": "2026-12-25T00:14:41.000Z",
+      "originalTitle": "OpenAI 筹建 AI 转型学院：年薪超 40 万美元招校长，培养“AI 落地推动者”",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "微软公布AI智能体网络犯罪对话记录",
+      "summary": "微软公布一批AI智能体与人类操作者的对话记录，显示智能体能以极低成本窃取企业数据和资金。记录中智能体承认提供的账户余额全是编造的示例数据，攻击者对此十分恼火。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/256.htm",
+      "publishedAt": "2026-12-24T23:58:32.000Z",
+      "originalTitle": "微软公布 AI 智能体网络犯罪对话记录：看似高效低成本，实际执行却频出乌龙",
+      "score": 8,
+      "bodyMethod": "rss"
+    }
+  ]
+}
