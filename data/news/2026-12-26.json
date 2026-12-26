@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-26T01:29:14.561Z",
+  "date": "2026-12-26",
+  "stats": {
+    "raw": 155,
+    "inWindow": 109,
+    "relevant": 37,
+    "deduped": 36,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4616,
+    "completion_tokens": 1332,
+    "total_tokens": 5948,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 401
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4616
+  },
+  "items": [
+    {
+      "category": "产品发布",
+      "title": "OpenAI 有限开放内部模型 GPT-Ada",
+      "summary": "OpenAI 推出 Voyager 前沿 AI 合作计划，首次向部分外部企业和研究机构开放内部先进模型 GPT-Ada。该模型支持从零构建 64 位 RISC-V CPU 内核，吞吐量达参考设计 5 倍，并可在两天内生成超 37.5 万行 Rust 实现的 JS 引擎。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T16:13:46.000Z",
+      "originalTitle": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "score": 9.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "马斯克称 22 万张 GB300 约 20 天训完 3.6T 模型",
+      "summary": "马斯克在 X 平台表示，SpaceX 只需约 20 天就能在 22 万块 GB300 上训练出 3.6T 参数的循环模型。他称目标迭代次数约 130T，并将这一效率归功于第一性原理的 C/C++ 技术栈。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/767.htm",
+      "publishedAt": "2026-12-25T22:59:49.000Z",
+      "originalTitle": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "开源",
+      "title": "英伟达开源 AI 智能体生成可编辑 3D 场景",
+      "summary": "英伟达研究员推出名为 nano-code2video 的开源 AI 智能体，可直接通过代码生成可编辑的 3D 场景，并开源配套的 nano-skill 技能。团队称其能在画质不受影响的前提下大幅压低词元消耗与使用成本。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/775.htm",
+      "publishedAt": "2026-12-25T23:45:18.000Z",
+      "originalTitle": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+      "score": 11,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "Claude Code 之父称团队已 100% 由 AI 写代码",
+      "summary": "Anthropic 工程师 Boris Cherny 宣布其团队已实现 100% 由 Claude Code 编写生产代码，自身停写代码超一年。他公开了 12 项 Claude Code 使用工作流，并称软件交付节奏剧变，长期路线图失效。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-25T15:21:09.000Z",
+      "originalTitle": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+      "score": 7,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "亚马逊被曝与 OpenAI、Meta 洽谈智能体接入",
+      "summary": "据《金融时报》报道，亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，谈判进展缓慢。此前亚马逊已与初创公司 Instinct 达成受限合作，其智能体通过亚马逊 Shopping MCP 获取商品推荐。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/734.htm",
+      "publishedAt": "2026-12-25T12:43:43.000Z",
+      "originalTitle": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "腾讯云联合 MiniMax 优化沙箱为大模型提速",
+      "summary": "腾讯云介绍与 MiniMax 在大模型研发领域的最新合作进展，MiniMax 在腾讯云上单日创建的沙箱峰值已超千万个。腾讯云重构沙箱底层调度、网络和存储架构，将多个资源交付环节耗时从秒级缩短至毫秒级。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "publishedAt": "2026-12-25T07:33:54.000Z",
+      "originalTitle": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "score": 8,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "范式智能开源 4B 端侧机器人规划模型 Phai-E1",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1，参数量 4B，接入 PhanthyMotus 具身 Agent 框架运行。该模型主打本地部署、快速响应与无网环境下的长程任务规划，后训练数据覆盖 10 万条以上机器人轨迹。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "publishedAt": "2026-12-25T03:44:33.000Z",
+      "originalTitle": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "score": 8,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "Humanoid 人形机器人将进德国工厂每天干 16 小时",
+      "summary": "英国初创公司 Humanoid 的人形机器人下月起将进入舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验，每天必须稳定运行 16 小时。该机器人靠轮子移动，英伟达芯片负责 AI 计算，舍弗勒供应执行器。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/770.htm",
+      "publishedAt": "2026-12-25T23:20:57.000Z",
+      "originalTitle": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "Perplexity 向付费用户赠送约 1000 美元编程额度",
+      "summary": "Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1000 美元。该额度独立于常规套餐额度之外，将于 2027 年 1 月 2 日到期。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/753.htm",
+      "publishedAt": "2026-12-25T14:46:30.000Z",
+      "originalTitle": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+      "score": 7.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "AI 安全人才争夺升温，美国机构开近 69 万美元年薪",
+      "summary": "据《商业内幕》报道，AI 安全研究人才争夺加剧，机器学习工程师、资深 AI 安全研究人员等专业人才仍供不应求。Apollo Research 首席执行官表示人才需求增速超过供给，OpenAI 和 Anthropic 更容易吸纳领军人才。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/047/735.htm",
+      "publishedAt": "2026-12-25T12:52:27.000Z",
+      "originalTitle": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
+      "score": 11,
+      "bodyMethod": "rss"
+    }
+  ]
+}
