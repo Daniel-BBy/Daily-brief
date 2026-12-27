@@ -1,7 +1,12 @@
 {
-  "updatedAt": "2026-12-26T01:29:14.563Z",
-  "latest": "2026-12-26",
+  "updatedAt": "2026-12-27T00:59:29.658Z",
+  "latest": "2026-12-27",
   "days": [
+    {
+      "date": "2026-12-27",
+      "count": 10,
+      "top": "微软确认 OneDrive 和 SharePoint 开发引入 AI 智能体编程"
+    },
     {
       "date": "2026-12-26",
       "count": 10,
