@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-29T03:54:44.307Z",
+  "date": "2026-12-29",
+  "stats": {
+    "raw": 155,
+    "inWindow": 100,
+    "relevant": 36,
+    "deduped": 36,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3543,
+    "completion_tokens": 708,
+    "total_tokens": 4251,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 54
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3543
+  },
+  "items": [
+    {
+      "category": "产品发布",
+      "title": "摩尔线程发布MTT C256超节点",
+      "summary": "摩尔线程在MUSA开发者大会发布MTT C256超节点，由256颗MTT S6000组成，AI算力可达610 PFLOPS，面向10万亿级大模型训练与高并发云端推理。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/048/933.htm",
+      "publishedAt": "2026-12-29T03:09:46.000Z",
+      "originalTitle": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "摩尔线程发布夸娥3.0十万卡集群",
+      "summary": "摩尔线程发布夸娥3.0十万卡超级智算集群，支持10万亿参数以上超大规模AI训练，AI算力可达240 EFLOPS，系统内存25PB，存储容量350PB。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/048/893.htm",
+      "publishedAt": "2026-12-29T02:35:44.000Z",
+      "originalTitle": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
+      "score": 9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "谷歌给Gemini数学能力设安全限制",
+      "summary": "Google DeepMind宣布对Gemini 4 Carbon和Neon实施新的安全限制，瞄准密码分析领域，并顺带划进一部分纯数学和理论计算机科学研究。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "publishedAt": "2026-12-28T07:32:44.000Z",
+      "originalTitle": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "score": 5.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "360起底AI打金攻击并发布防护方案",
+      "summary": "50余家第三方支付机构银企直连系统遭黑客借助AI工具攻击，个别企业账户被盗划数百万元。360完成攻击识别与追踪，首次还原AI打金攻击完整链路。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "publishedAt": "2026-12-28T03:59:39.000Z",
+      "originalTitle": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "score": 6.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "亚马逊云科技推出Assurance合规服务",
+      "summary": "AWS Assurance正式可用，用AI让审计证据持续更新，可跨账户和区域监控资源，并将扫描结果映射到SOC 2、PCI DSS等15个以上合规框架控制项。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "originalTitle": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "score": 7,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "MiniMax公开AI管家Bunny底层架构",
+      "summary": "MiniMax Code工程师分享AI工作管家Bunny的核心机制，用户在主对话中提需求并验收成果。模拟评测显示3至5项任务并行时，人的注意力开销降低约20%至68%。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "publishedAt": "2026-12-28T05:51:57.000Z",
+      "originalTitle": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "score": 8,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "政策监管",
+      "title": "特朗普拒签更严AI出口管制法案",
+      "summary": "特朗普拒绝签署更严格的AI出口管制法案，但将让其成为法律。他在X平台发文称该法案没有必要，且会严重损害中美关系。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "publishedAt": "2026-12-28T15:13:10.000Z",
+      "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "score": 4.9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Claude Desktop移除欺诈预防测试",
+      "summary": "Claude Desktop更新移除了近期在不到10%的Free、Pro、Max和Ultra账户上运行的欺诈预防测试，该测试未读取聊天和文档，收集的信息正在删除。",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "originalTitle": "Removing a fraud prevention test from Claude",
+      "score": 6.2,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "生成式AI重构直播视频生成生态",
+      "summary": "视频生成技术正从能生成转向可编辑、可交互、可商用，流光见影已在抖音直播中支撑毫秒级动态换装与场景切换。行业共识转向稳定、快速、支持交互编辑。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-28T18:36:52.000Z",
+      "originalTitle": "告别传统模式：生成式 AI 如何重构直播新生态？",
+      "score": 5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "IT早报：特朗普拒签芯片管制法案",
+      "summary": "特朗普称不会签署《出口管制现代化法案》，理由是法案没有必要且会严重损害中美关系。王传福要求比亚迪高管对外讲话客观，尽可能不评价同行或竞品。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/048/822.htm",
+      "publishedAt": "2026-12-28T23:26:55.000Z",
+      "originalTitle": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
+      "score": 9,
+      "bodyMethod": "rss"
+    }
+  ]
+}
