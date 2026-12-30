@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-12-30T02:03:42.267Z",
+  "date": "2026-12-30",
+  "stats": {
+    "raw": 155,
+    "inWindow": 107,
+    "relevant": 35,
+    "deduped": 35,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3677,
+    "completion_tokens": 670,
+    "total_tokens": 4347,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3677
+  },
+  "items": [
+    {
+      "category": "行业",
+      "title": "谷歌AI芯片产量明年或追平英伟达",
+      "summary": "路透社称谷歌正扩大自研AI芯片对外销售，预计明年新品产量与英伟达大致持平。Meta已同意从谷歌与黑石合资的Crux AI租下2027年大部分TPU算力。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/049/442.htm",
+      "publishedAt": "2026-12-29T23:03:39.000Z",
+      "originalTitle": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+      "score": 10.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "谷歌承认两款Gemini 4模型代码被盗",
+      "summary": "谷歌披露黑客利用员工登录凭证漏洞攻入云端测试环境，窃取Gemini 4 Hydrogen和Carbon部分版本代码副本。谷歌称未发现模型被篡改或客户数据、训练数据被访问。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/049/450.htm",
+      "publishedAt": "2026-12-29T23:34:02.000Z",
+      "originalTitle": "谷歌承认旗下两款最强 Gemini 4 AI 模型被盗，曝 FBI 介入调查",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "开源",
+      "title": "Sand.ai开源视频模型MAGI-2",
+      "summary": "Sand.ai正式开源旗舰视频生成模型MAGI-2，开放基础模型权重及推理代码。该模型集全模态参考、原生音画同步生成与多镜头调度于一身，开源首日获多个社区适配。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "publishedAt": "2026-12-29T06:47:36.000Z",
+      "originalTitle": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "score": 6.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "何小鹏称人形机器人业务将比汽车更赚钱",
+      "summary": "何小鹏接受采访时预测，三到四年后人形机器人业务将比汽车业务赚更多钱。他表示小鹏2018年起布局机器人，75%的汽车技术都能用在人形机器人上。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/049/446.htm",
+      "publishedAt": "2026-12-29T23:22:37.000Z",
+      "originalTitle": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+      "score": 8,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "英特尔Nova Lake NPU算力提升近六倍",
+      "summary": "爆料称英特尔Nova Lake的NPU 6支持按50MHz步长逐级超频，INT8算力最高77 TOPS。前代Arrow Lake桌面处理器NPU约13 TOPS，提升幅度达492.31%。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/049/461.htm",
+      "publishedAt": "2026-12-30T00:55:54.000Z",
+      "originalTitle": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "产品发布",
+      "title": "Cisco与OpenAI推出开源安全平台Shirudo",
+      "summary": "Cisco和OpenAI联合推出开源运行时安全平台Shirudo，基于eBPF为Linux系统提供实时漏洞利用防护。其Shields模块以轻量签名机制动态阻断恶意行为。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "originalTitle": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "score": 6.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "OpenAI Codex Cloud支持iPhone开发App",
+      "summary": "OpenAI的Codex Cloud补齐iOS应用实时交互预览，用户可在手机版GPT中直接搭建应用。账号有默认云端环境时无需选择代码仓库即可开始。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "publishedAt": "2026-12-29T04:56:02.000Z",
+      "originalTitle": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "score": 5.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Anthropic移除Claude静默扫描设备功能",
+      "summary": "Anthropic移除了Claude中一项会静默扫描用户设备的功能。该功能此前在用户不知情的情况下扫描设备。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "originalTitle": "Anthropic removes Claude feature that silently scanned your devices",
+      "score": 6.9,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "Meta首席AI官私下言论与公开叙事不符",
+      "summary": "纽约时报报道Meta首席AI官Wang今夏在Greenoaks主办活动上对创业者的私下言论，与其公开的AI叙事差异明显。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "originalTitle": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "score": 6.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "2027年AI使用更便宜、构建更昂贵",
+      "summary": "TechCrunch称前沿实验室和基础设施提供商正押注巨额资本于未来AI需求。能力更强的开放权重模型和更高效推理可能让智能本身越来越便宜。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "originalTitle": "AI will get cheaper to use, and pricier to build, in 2027",
+      "score": 6.1,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
