@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2027-01-01T01:59:39.168Z",
+  "date": "2027-01-01",
+  "stats": {
+    "raw": 155,
+    "inWindow": 104,
+    "relevant": 31,
+    "deduped": 30,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 4655,
+    "completion_tokens": 768,
+    "total_tokens": 5423,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 4655
+  },
+  "items": [
+    {
+      "category": "行业",
+      "title": "英伟达2026年股价下跌27.69%",
+      "summary": "截至2026年最后一个交易日，英伟达全年股价下跌27.69%，市值蒸发2.52万亿美元，创2022年以来最差年度表现。当前市值3.24万亿美元，较10月6日历史最高市值缩水43.75%，第四季度单季重挫逾41%。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/686.htm",
+      "publishedAt": "2027-01-01T00:42:48.000Z",
+      "originalTitle": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去 2.52 万亿美元近半个自己",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "Anthropic称内部51%研发达自动化级别4",
+      "summary": "Claude Code负责人Boris Cherny宣称“软件奇点”已到，Anthropic官方研报称内部51%的AI研发工作达到“自动化级别4”。《金融时报》披露其内部预测最快2027年中期实现有意义的递归自我改进。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T19:04:31.000Z",
+      "originalTitle": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "score": 7,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "具身智能",
+      "title": "小米发布具身基座模型XR-2",
+      "summary": "小米发布新一代具身基座模型Xiaomi-Robotics-2，称是国内首个开放场景、开放任务、开箱即用的具身基座模型。在200多个真实任务中通过零样本泛化验证，家庭场景25分钟完成衣物整理全流程。",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "publishedAt": "2026-12-31T03:41:23.000Z",
+      "originalTitle": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "score": 6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "微软用Vibe Coding重做Win11照片图库",
+      "summary": "微软公开宣称用Vibe Coding方式重做了Windows 11内置“照片”应用中的图库，官方源码里将核心文件命名为VibePhotos。今年11月，这套由AI主导编写的新版图库推向全球超过10亿用户的Windows。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T19:18:43.000Z",
+      "originalTitle": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "高端光模块出口同比增长超100倍",
+      "summary": "2026年AI相关算力硬件成为我国外贸增长新动能，集成电路、液冷散热设备、高速光模块等出口表现亮眼。湖北武汉龙头企业800G及以上高端光模块出口同比增长超过100倍。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/652.htm",
+      "publishedAt": "2026-12-31T13:07:19.000Z",
+      "originalTitle": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+      "score": 7,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "微软高管承认Excel Copilot初期表现不佳",
+      "summary": "微软Office负责人苏米特·乔汉坦言，Excel中的Copilot刚推出时产品表现“并不出色”，该功能此前已以每人每月30美元面向企业用户销售。她表示当时聊天模型无法胜任深度推理任务。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/681.htm",
+      "publishedAt": "2026-12-31T23:57:28.000Z",
+      "originalTitle": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+      "score": 9,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "OpenAI智能体在数学领域取得突破",
+      "summary": "据《纽约时报》报道，OpenAI今秋让AI智能体寻找数学与计算机科学的突破，使用被称为“tensor geometry”的方法，攻克了黎曼假设相关问题。报道称AI可能真的开始产生新想法。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "originalTitle": "AI is coming up with math that even experts find strange",
+      "score": 5.6,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "腾讯云推出AI免费安全体检计划",
+      "summary": "腾讯云面向中国内地企业推出“AI免费安全体检计划”，限时免费开放AI自主渗透测试产品“无境”，该计划将于元旦后在中国香港上线。企业授权后，多个智能体可协同从攻击者视角模拟攻击。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T14:48:57.000Z",
+      "originalTitle": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
+      "score": 7.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "研究",
+      "title": "Claude Code作者用AI回溯历史提交查Bug",
+      "summary": "Claude Code作者Boris Cherny提出用AI分析历史提交构建低成本静态检查机制，目标拦截90%复发Bug。实测在Actual Budget项目中未达拦截目标，但意外发现多个未报告的线上隐患。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "publishedAt": "2026-12-31T22:53:46.000Z",
+      "originalTitle": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "score": 8,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "TechCrunch列出AI项目与创业公司死亡名单",
+      "summary": "TechCrunch发布AI项目与创业公司“墓地”名单。10月，聊天机器人平台Character.ai在成立五年后申请破产；此后OpenAI投资的笔记应用Mem宣布将于1月关闭。",
+      "source": "TechCrunch",
+      "sourceId": "tc",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "originalTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "score": 5.6,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
