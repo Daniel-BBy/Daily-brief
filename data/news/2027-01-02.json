@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2027-01-02T02:08:12.455Z",
+  "date": "2027-01-02",
+  "stats": {
+    "raw": 155,
+    "inWindow": 86,
+    "relevant": 15,
+    "deduped": 15,
+    "feeds": [
+      "IT之家:60",
+      "量子位:10",
+      "InfoQ中文:20",
+      "新浪科技:15",
+      "TechCrunch:20",
+      "The Verge:10",
+      "Hacker News:20"
+    ]
+  },
+  "usage": {
+    "prompt_tokens": 3657,
+    "completion_tokens": 788,
+    "total_tokens": 4445,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 3657
+  },
+  "items": [
+    {
+      "category": "政策监管",
+      "title": "纽约州AI安全新法生效，重大事件须72小时上报",
+      "summary": "纽约州《负责任的人工智能安全与教育法》生效，前沿AI开发商发生重大安全事件须在72小时内上报州政府主管部门。发布新模型或重大改动后推出新版本时，也须公开透明度报告。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/853.htm",
+      "publishedAt": "2027-01-01T23:40:07.000Z",
+      "originalTitle": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "政策监管",
+      "title": "美国候任众议长杰弗里斯呼吁暂停先进AI研发",
+      "summary": "即将出任美国众议院议长的民主党人哈基姆·杰弗里斯呼吁暂停先进AI模型研发，称需先确保美国人民乃至全人类的安全。他表示民主党接管国会后将改变过去几年任由AI行业发展的做法。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/858.htm",
+      "publishedAt": "2027-01-02T00:27:14.000Z",
+      "originalTitle": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+      "score": 6,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "Anthropic称“无意中”向第三方发送聊天与位置数据",
+      "summary": "Anthropic表示其“无意中”将用户的聊天和位置数据发送给了第三方。该消息由The Verge报道，具体细节未在正文中展开。",
+      "source": "The Verge",
+      "sourceId": "verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "originalTitle": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "score": 5.4,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "行业",
+      "title": "中国联通元景算力接入腾讯WorkBuddy",
+      "summary": "中国联通宣布元景算力自2027年1月1日起正式接入腾讯WorkBuddy，用户可在桌面端或手机端直接调用元景MaaS平台模型。联通推出以“元铢”为单位的独立计费体系，MaaS词元包10元/月起。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/822.htm",
+      "publishedAt": "2027-01-01T13:26:39.000Z",
+      "originalTitle": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "score": 7,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "马斯克称不介意对手用Grok 5搞AI研发",
+      "summary": "马斯克表示即便用户拿Grok 5去研究竞争对手的AI，SpaceX也不会限制模型，称同行之间就应该相互帮助。此前Anthropic宣布从下一代Claude Opus起拒绝帮助用户研究从零训练模型。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/862.htm",
+      "publishedAt": "2027-01-02T00:45:32.000Z",
+      "originalTitle": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "AI辅助网络攻击4个月增91倍，网安团队满负荷",
+      "summary": "CrowdStrike年度威胁报告显示，2026年7月至11月其观测到的AI辅助入侵增长了91倍。ISC2调查显示近三分之二网络安全从业者称所在组织缺少人手，77%处于中度到高度工作压力之下。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/840.htm",
+      "publishedAt": "2027-01-01T15:15:51.000Z",
+      "originalTitle": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+      "score": 5.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "行业",
+      "title": "AI越强律师越忙，美国私营律所就业创近40年新高",
+      "summary": "据《华尔街日报》报道，过去一年AI产品越来越普及，美国私营律所就业人数却不降反升，营收大涨，律师工作时长创历史新高。科技企业并购、数据中心融资协议、版权纠纷等业务纷纷找上律所。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/866.htm",
+      "publishedAt": "2027-01-02T01:15:43.000Z",
+      "originalTitle": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
+      "score": 6.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "Strands Evals治理框架优化提升智能体成功率",
+      "summary": "亚马逊云科技在Strands Evals中推出治理框架优化功能，支持在token预算等约束下自动搜索提示指令、摘要阈值等治理参数的最优组合。该功能已在τ²-bench telecom等基准上验证，改善Claude Haiku 5.5智能体性能。",
+      "source": "InfoQ中文",
+      "sourceId": "infoq",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "originalTitle": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "score": 4.5,
+      "bodyMethod": "paragraphs"
+    },
+    {
+      "category": "产品发布",
+      "title": "Relay发布AI智能体遥控器Relay Q",
+      "summary": "Relay推出AI智能体遥控器Relay Q，主打按键式语音交互，按住说话松开后可将口述内容转为整理润色的文字。设备支持复杂语音指令，早期支持者套装售价150美元。",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "url": "https://www.ithome.com/1/050/864.htm",
+      "publishedAt": "2027-01-02T01:08:13.000Z",
+      "originalTitle": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
+      "score": 8.5,
+      "bodyMethod": "rss"
+    },
+    {
+      "category": "研究",
+      "title": "论文提出18 KiB纯代码语音活动检测",
+      "summary": "arXiv论文《code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99》提出用18 KiB的C99代码实现可解释的流式语音活动检测，作者为Jiasheng Zhuang等三人。",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "originalTitle": "Detecting speech without AI in just 18 KiB of C",
+      "score": 6.7,
+      "bodyMethod": "paragraphs"
+    }
+  ]
+}
